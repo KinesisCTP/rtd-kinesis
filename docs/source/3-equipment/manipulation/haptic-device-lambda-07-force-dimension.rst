@@ -95,14 +95,6 @@ Development repositories
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Keep the full device workspace clear before power-up, calibration, or force-enabled operation; the mechanism moves automatically during calibration and must not be touched.
-   - Begin user-developed applications at low force and speed settings where practicable, and remain ready to disable force output or power off the controller if movement is unexpected.
-   - Use only the original Force Dimension controller power supply and inspect the power, USB, and device cables before use.
-   - Do not disassemble the device, remove its panels, or use it when cables, connectors, the enclosure, or motion appear damaged or abnormal.
-   - Switch off the device when it is not in use and retain the original packaging for storage or shipment.
-
 **Access and operational conditions**
 
 - Available to trained and authorised users for supervised laboratory work at the designated KINESIS workstation.
@@ -110,17 +102,6 @@ Safety & operating limits
 **Approved operating area**
 
 - Designated stable work surface in the KINESIS CTP Lab, C3.B2.029.E.
-
-**Environmental limits**
-
-- Indoor, dry operation on a stable work surface with the complete mechanism workspace clear of obstacles.
-- Keep the device, controller, power supply, and connections away from water and other liquids.
-
-**Required attire and conditional PPE**
-
-- Lab-appropriate street clothing: long trousers and closed-toed shoes.
-
-
 
 Keywords
 --------

@@ -105,15 +105,6 @@ Typical workflows
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Hazardous voltages can exist at the output and load connections because this supply is rated above 40 V. Ensure that the load and its connections have no accessible live parts.
-   - Turn the supply off before connecting or changing output wiring. Size load wiring for the maximum continuous short-circuit output current, and use insulation rated above the supply's maximum output voltage.
-   - Use the supplied, correctly rated AC power assembly and maintain protective earth. AC-source wiring, connection, or modification must be performed by qualified personnel.
-   - OVP, OCP, OPP, CV-to-CC, and CC-to-CV protection are disabled by factory default; set protections appropriate to the DUT before enabling the output.
-   - Do not remove covers, disassemble the case, or attempt internal fuse replacement. Internal service is restricted to qualified authorized personnel, and dangerous internal voltages may remain after power is removed.
-   - If the instrument is damaged or contaminated, remove it from service, label it not to be operated, and arrange service through B&K Precision.
-
 **Access and operational conditions**
 
 - Equipment-specific training and SOP review are mandatory before operation. "High Voltage" signage must be posted whenever the supply is in use.
@@ -121,18 +112,6 @@ Safety & operating limits
 **Approved operating area**
 
 - A designated electrical workbench inside the KINESIS CTP Lab.
-
-**Environmental limits**
-
-- Operate indoors only.
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-- Use and handle the equipment in a clean, low-dust environment.
-- Operate indoors in a Pollution Degree 2 environment from 0–40 °C at no more than 90% relative humidity, non-condensing.
-- Storage temperature is −40–85 °C.
-- Maintain at least 25 mm clearance around sides containing air inlet or exhaust ports; do not operate in direct sunlight or where cooling airflow is restricted.
-- Do not operate around corrosive, noxious, or flammable fumes, gases, vapors, chemicals, or finely divided particulates, or where liquid spill or condensation is possible.
-
-
 
 Keywords
 --------

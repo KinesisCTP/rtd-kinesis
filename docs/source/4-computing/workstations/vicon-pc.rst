@@ -41,7 +41,7 @@ Vicon Host PC - Intel NUC 11 Enthusiast
 Overview
 --------
 
-Dedicated Intel NUC 11 Enthusiast mini PC that became the active Windows host for the KINESIS Vicon motion-capture and HERMES data-broadcast system on 2026-07-10.
+Dedicated Intel NUC 11 Enthusiast mini PC that serves as the Windows host for the KINESIS Vicon motion-capture and HERMES data-broadcast system.
 
 Specifications
 --------------
@@ -88,24 +88,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - This computer is dedicated to the Vicon infrastructure.
-   - Coordinate configuration, licensing, and network changes with the lab administrator.
-
 **Access and operational conditions**
 
-- Dedicated infrastructure host. Configuration, licensing, and network changes require lab-administrator approval.
-
-**Environmental limits**
-
-- Operate indoors only.
-
-**Operational controls**
-
-- Use only as part of its dedicated infrastructure configuration.
-
-- **Software licence:** Required.
+- Dedicated host for the Vicon motion-capture system; not available for general computing use.
 
 Related equipment & documentation
 ---------------------------------

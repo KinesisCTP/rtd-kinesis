@@ -99,14 +99,6 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Primary hazards include pinch or crush points, objects dropped or ejected during fast motion, entanglement, and damaged 24 V DC SELV wiring.
-   - Keep hands and clothing clear while powered and verify the grasp mode, speed, and force in teach mode before automated runs.
-   - Use a certified 24 V DC supply with a 4 A fuse, inspect and strain-relieve cables, and never connect the gripper to AC or modify its wiring.
-   - For emergency shutdown, press the host robot's emergency stop or cut the 24 V DC supply.
-   - For storage, power off the gripper, disconnect its cables, and protect it from dust, moisture, and temperature extremes.
-
 **Access and operational conditions**
 
 - Indoor operation on a level, non-slip floor. Requires a dedicated 24 V DC bench supply and Ethernet/fieldbus cabling routed along the robot harness.
@@ -117,20 +109,6 @@ Safety & operating limits
 
 Operations outside the approved area require a submitted and approved
 `Robotics Review Committee (RRC) Mission Review Form <https://docs.google.com/forms/d/e/1FAIpQLSdj0OyfnCpAIcmQqXW_oNY_B6kJzBgunmGXpXxznvEGFAQ2Ew/viewform>`_ before the experiment begins.
-
-**Environmental limits**
-
-- Operate indoors only.
-
-**Required attire and conditional PPE**
-
-- Safety glasses or safety goggles.
-
-**Operational controls**
-
-- Supervisor required
-- Plan, route, and supervise the tether or cable throughout operation.
-
 
 Related equipment & documentation
 ---------------------------------

@@ -208,7 +208,7 @@
       "qty": 1,
       "active": true,
       "short_description": "The NVIDIA DGX Spark is a purpose-built AI workstation powered by NVIDIA Grace Blackwell technology, designed for advanced AI development, model training, and inference workloads with exceptional performance and energy efficiency.",
-      "availability_notes": "Access restricted to authorized personnel. Schedule intensive workloads to minimize conflicts with other users.",
+      "availability_notes": "Access restricted to authorized personnel.",
       "risk_assessment_required": false,
       "primary_contact": "Samuel A. Prieto",
       "training_required": true,
@@ -540,47 +540,6 @@
         "section": "ground",
         "slug": "autonomous-buggy-rb-car-robotnik",
         "page_kind": "standalone"
-      }
-    },
-    {
-      "equipment_id": "b1e2a063-95c4-4252-abfc-2aa5e6fed614",
-      "name": "CRF-01842- ZBook G6 17'' 64Go",
-      "manufacturer": "HP",
-      "model": "ZBook 17 G6 Mobile Workstation",
-      "category": "compute",
-      "item_class": "PC",
-      "item_type": "accessory",
-      "location": "C3.B2.029.E (KINESIS CTP)",
-      "qty": 1,
-      "active": true,
-      "short_description": "A high-performance mobile workstation laptop with 17-inch display and NVIDIA RTX 5000 GPU, dedicated to controlling and processing data from the Creaform Go!SCAN 3D handheld scanner. Runs VXelements software for real-time 3D reconstruction.",
-      "availability_notes": null,
-      "risk_assessment_required": false,
-      "primary_contact": "Samuel A. Prieto",
-      "training_required": null,
-      "training_link": null,
-      "image_filename": null,
-      "tags": [
-        "laptop",
-        "PC",
-        "workstation",
-        "portable",
-        "compute"
-      ],
-      "capabilities": {
-        "gpu": "NVIDIA Quadro RTX 5000 (16 GB GDDR6)",
-        "ram_gb": 64,
-        "display": "17.3-inch",
-        "purpose": "Creaform Go!SCAN 3D control and data processing"
-      },
-      "constraints": null,
-      "wiki": {
-        "section": "workstations",
-        "slug": "creaform-control-laptop",
-        "page_kind": "component",
-        "parent_equipment_ids": [
-          "e2bac7bc-5107-4331-8783-49a221223ece"
-        ]
       }
     },
     {
@@ -2936,8 +2895,8 @@
       "location": "C3.B2.029.E (KINESIS CTP)",
       "qty": 1,
       "active": true,
-      "short_description": "Dedicated Intel NUC 11 Enthusiast mini PC that became the active Windows host for the KINESIS Vicon motion-capture and HERMES data-broadcast system on 2026-07-10.",
-      "availability_notes": "Dedicated infrastructure host. Configuration, licensing, and network changes require lab-administrator approval.",
+      "short_description": "Dedicated Intel NUC 11 Enthusiast mini PC that serves as the Windows host for the KINESIS Vicon motion-capture and HERMES data-broadcast system.",
+      "availability_notes": "Dedicated host for the Vicon motion-capture system; not available for general computing use.",
       "risk_assessment_required": false,
       "primary_contact": "Samuel A. Prieto",
       "training_required": false,

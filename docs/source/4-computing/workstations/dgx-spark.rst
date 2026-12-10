@@ -95,20 +95,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Schedule compute-intensive jobs during off-peak hours when possible.
-   - Monitor GPU memory usage and close completed jobs promptly.
-   - Maintain proper ventilation around the system.
-   - Do not interrupt running training jobs without coordinating with other users.
-   - Follow lab data-management policies when storing models and datasets.
-
 **Access and operational conditions**
 
-- Access restricted to authorized personnel. Schedule intensive workloads to minimize conflicts with other users.
-
-- **Software licence:** Required.
-
+- Access restricted to authorized personnel.
 
 Keywords
 --------

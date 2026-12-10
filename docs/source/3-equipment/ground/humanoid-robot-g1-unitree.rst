@@ -144,14 +144,6 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Key hazards include high-torque actuators, loss of stability or falling during locomotion, battery fire or burns if damaged, and heat after extended use.
-   - Maintain a safe working radius of at least 2 m.
-   - Never attempt to catch or support the robot if it begins to fall, and do not touch the joints or core immediately after use.
-   - For emergency stop, press L1+A on the remote to enter damping mode; if the robot is unresponsive, use the battery power-off sequence or remove the battery.
-   - For storage, enter damping mode, power off, remove the battery, and support the robot in a seated or suspended position.
-
 **Access and operational conditions**
 
 - Only trained and authorised personnel are allowed to operate or programme the robot. Operating area must be clear of obstacles and bystanders with a minimum 2 m radius.
@@ -162,17 +154,6 @@ Safety & operating limits
 
 Operations outside the approved area require a submitted and approved
 `Robotics Review Committee (RRC) Mission Review Form <https://docs.google.com/forms/d/e/1FAIpQLSdj0OyfnCpAIcmQqXW_oNY_B6kJzBgunmGXpXxznvEGFAQ2Ew/viewform>`_ before the experiment begins.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-
-
 
 Keywords
 --------

@@ -93,16 +93,6 @@ Typical workflows
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Use the host system's emergency stop to halt motion; the hand has no specified dedicated emergency shutdown.
-   - Disconnect the 24 V DC supply only when it is safe to approach.
-   - Inspect the GX12 cable and connector before each use and do not operate with damaged insulation.
-   - Securely mount the hand before energising it and keep hands clear during actuation.
-   - Use reduced speed during setup and teaching, and configure force thresholds to stop on unintended contact.
-   - Announce motions and keep loose clothing and jewellery away from finger travel paths.
-   - Store the hand powered off and protected from dust and mechanical loads on the fingers or palm.
-
 **Access and operational conditions**
 
 - Operation requires training and authorisation. Intended for bench-top and robot-mounted use.
@@ -113,18 +103,6 @@ Safety & operating limits
 
 Operations outside the approved area require a submitted and approved
 `Robotics Review Committee (RRC) Mission Review Form <https://docs.google.com/forms/d/e/1FAIpQLSdj0OyfnCpAIcmQqXW_oNY_B6kJzBgunmGXpXxznvEGFAQ2Ew/viewform>`_ before the experiment begins.
-
-**Environmental limits**
-
-- Operate indoors only.
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-- Safety goggles.
-
 
 Related equipment & documentation
 ---------------------------------

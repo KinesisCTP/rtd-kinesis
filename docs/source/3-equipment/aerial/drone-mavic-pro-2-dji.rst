@@ -143,13 +143,6 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Key hazards include high-speed propellers and LiPo-battery fire or thermal runaway.
-   - Restrict access, maintain visual line of sight, and keep spectators outside a 5 m exclusion zone.
-   - Before each flight, inspect the propellers and batteries and keep clear of power lines and reflective or magnetic structures.
-   - For storage, power off the aircraft and remote controller, remove the battery, fit the gimbal clamp and cover, and fold the arms and propellers.
-
 **Access and operational conditions**
 
 - Hands-on training and review of the SOP and user manual are required before operating. Outdoor operations require a GCAA drone pilot licence and prior EHS coordination.
@@ -157,20 +150,6 @@ Safety & operating limits
 **Approved operating area**
 
 - KINESIS CTP Arena and flight locations explicitly approved through the applicable NYUAD EHS and aviation-authority processes.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-- Fly only in open, dry conditions within the approved wind, visibility, and altitude limits.
-- Keep batteries in a fire-retardant container at 5–40 °C and 40–65% state of charge for storage.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-- Safety glasses.
-
-
 
 Keywords
 --------

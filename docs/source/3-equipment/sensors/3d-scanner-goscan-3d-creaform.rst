@@ -102,33 +102,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - To stop the scanner, disconnect the USB 3.0 cable from the laptop or unplug the 18 V in-line adaptor.
-   - Route and inspect the 4 m cable to prevent trips and abrasion, and disconnect power before cleaning or changing accessories.
-   - Avoid looking directly at the bright structured-light pattern.
-   - Take short rest breaks or alternate hands to reduce ergonomic strain.
-   - Store the scanner in its padded case with the USB dust cap fitted, and do not touch the calibration-plate targets.
-
 **Access and operational conditions**
 
 - Only personnel who have completed the Go!SCAN 3D induction may operate the scanner or handle its power connections.
-
-**Environmental limits**
-
-- Operate indoors only.
-- Store in a dry indoor area at 5–55 °C and 10–90% non-condensing relative humidity.
-
-**Operational controls**
-
-- Supervisor required
-- Plan, route, and supervise the tether or cable throughout operation.
-
-
-Related equipment & documentation
----------------------------------
-
-- **Component or accessory:** :doc:`CRF-01842- ZBook G6 17'' 64Go </4-computing/workstations/creaform-control-laptop>`
 
 Keywords
 --------

@@ -138,15 +138,6 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Maintain a safe working radius of at least 2 m and avoid standing directly in front of or behind the robot because it may lose stability or fall.
-   - For emergency stop, press L1+A on the remote to enter damping mode; the motors power down and the robot falls in place.
-   - If the robot is unresponsive, use the battery power-off sequence or remove the battery.
-   - Only trained personnel may charge, connect, or replace the battery.
-   - The SELV system monitors critical faults and alerts or locks the robot when required.
-   - For storage, enter damping mode, power off, remove the battery, and support the robot in a seated or suspended position; never store it standing unsupported.
-
 **Access and operational conditions**
 
 - Only trained and authorised personnel are allowed to operate or programme the robot. Operators must remind bystanders not to approach the robot during demonstrations.
@@ -157,17 +148,6 @@ Safety & operating limits
 
 Operations outside the approved area require a submitted and approved
 `Robotics Review Committee (RRC) Mission Review Form <https://docs.google.com/forms/d/e/1FAIpQLSdj0OyfnCpAIcmQqXW_oNY_B6kJzBgunmGXpXxznvEGFAQ2Ew/viewform>`_ before the experiment begins.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-
-
 
 Keywords
 --------

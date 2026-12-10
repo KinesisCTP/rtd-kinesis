@@ -13,7 +13,6 @@ provide specifications, access information, operating guidance, and related reso
    :caption: Workstations
 
    ai-workstation
-   creaform-control-laptop
    dgx-spark
    dual-boot-workstation
    vicon-pc

@@ -155,14 +155,6 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Primary hazards include rotating propellers, lithium-polymer battery fire, and impact or falling from height. The protective cage reduces but does not remove these hazards.
-   - Do not fly in environments with known or potential flammable gas.
-   - Do not fly over or close to people who are not part of the flight operation.
-   - Never leave batteries unattended while charging, and keep them away from flammable materials. Store and transport them in their dedicated case.
-   - Outdoor flights require a GCAA drone pilot licence and prior NYUAD EHS approval, and must meet all applicable outdoor flying requirements.
-
 **Access and operational conditions**
 
 - Not yet available to users. Operation requires completion of the Flyability online pilot training course and certificate, an approved local SOP and risk assessment, and commissioning checks. Booking opens once these are complete.
@@ -170,24 +162,6 @@ Safety & operating limits
 **Approved operating area**
 
 - Indoor areas with the required approvals. Outdoor flights are permitted only where all applicable outdoor flying approvals are in place.
-
-**Environmental limits**
-
-- Designed for indoor and confined-space flight; outdoor flights are subject to the outdoor flying requirements and wind limits.
-- Operating temperature 0 to 50 C; batteries must be pre-conditioned between 10 and 40 C before flight.
-- Do not fly in rain or standing water; the aircraft is splash- and dust-resistant only.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-- Safety goggles.
-
-**Operational controls**
-
-- Permit required
-
-
 
 Keywords
 --------

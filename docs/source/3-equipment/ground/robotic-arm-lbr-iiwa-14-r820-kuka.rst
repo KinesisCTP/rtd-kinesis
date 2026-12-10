@@ -113,14 +113,6 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Maintain at least 2 m clearance around the arm during automatic motion.
-   - Verify the Emergency-Stop and enabling switches before every shift.
-   - Run new or edited programs first in Manual Reduced Velocity (T1).
-   - Never enter the workspace unless the robot is in T1 or powered down with the brakes applied.
-   - For storage, power off the Sunrise Cabinet, wait for its fans and indicators to stop, unplug AC mains, and rest the robot in a seated or folded posture with axis brakes engaged.
-
 **Access and operational conditions**
 
 - Only trained and authorised personnel may programme or run the robot.
@@ -131,18 +123,6 @@ Safety & operating limits
 
 Operations outside the approved area require a submitted and approved
 `Robotics Review Committee (RRC) Mission Review Form <https://docs.google.com/forms/d/e/1FAIpQLSdj0OyfnCpAIcmQqXW_oNY_B6kJzBgunmGXpXxznvEGFAQ2Ew/viewform>`_ before the experiment begins.
-
-**Environmental limits**
-
-- Operate indoors only.
-- Operate and store the system indoors within the temperature, humidity, ventilation, vibration, and dust limits specified in the KUKA manuals.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-
-
 
 Keywords
 --------

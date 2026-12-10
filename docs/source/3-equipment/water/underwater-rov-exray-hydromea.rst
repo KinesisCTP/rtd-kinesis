@@ -136,36 +136,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Key hazards include rotating thrusters, tether trips or entanglement, LiPo thermal runaway, collision after loss of control, and drowning at the water's edge.
-   - Keep at least 1 m clear of armed thrusters and disarm the ROV before lifting or transport.
-   - Assign dedicated tether management throughout tethered operation.
-   - Inspect connectors and O-rings before deployment and follow the power-on-last sequence.
-
 **Access and operational conditions**
 
 - Requires hands-on training and authorisation. Minimum two-person rule during all operations. PFDs must be worn during field deployments.
-
-**Environmental limits**
-
-- Operate only in the water conditions and depth limits stated in the equipment manual.
-- Operate at 0–40 °C and no deeper than 100 m.
-- Restrict deployment to currents no greater than 2 knots and visibility suitable for the approved mission.
-- The tetherless FLYOUT configuration is not approved for open-water operation.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-- A personal flotation device is required when working at the edge of a tank, quay, vessel, or open water.
-
-**Operational controls**
-
-- Two-person operation
-- Plan, route, and supervise the tether or cable throughout operation.
-
-
 
 Keywords
 --------

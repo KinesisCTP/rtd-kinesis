@@ -28,9 +28,9 @@ Essential Safety Controls
 - Report incidents, near-misses, unsafe conditions, and equipment damage
   immediately.
 
-The :doc:`equipment index </3-equipment/index>` links to the operating area,
-training, attire, PPE, RA, SOP, and model-specific controls recorded for each
-system.
+Each page in the :doc:`equipment index </3-equipment/index>` records the
+approved operating area and access conditions for the system. The equipment
+RAs specify the training, attire, PPE, and model-specific controls.
 
 Operating Areas
 ---------------

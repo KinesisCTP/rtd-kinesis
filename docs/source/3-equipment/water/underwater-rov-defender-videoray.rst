@@ -155,39 +155,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Keep power cords, connectors, and the console out of the water, and handle power cords only with dry hands.
-   - Test the GFCI and line-insulation monitor and verify the console-to-ROV interlock before operation.
-   - Keep hands, hair, clothing, and tools clear of thrusters and the optional manipulator, and disable automatic or dynamic positioning before recovery.
-   - Manage tether slack and strain relief to prevent trips, entanglement, and snags.
-   - Use guardrails or barriers where practical during open-water work, and keep a rescue pole and throw-line available near test tanks.
-   - After diving, especially in salt water, rinse or soak the equipment with fresh water without high-pressure spray and allow it to dry completely before storage.
-
 **Access and operational conditions**
 
 - Trained personnel required with role separation: Pilot, Tether Handler, Accessory Operator/Observer. Two-person rule during launch and recovery. PFDs must be worn when working over open water. The official user manual must be consulted before use.
-
-**Environmental limits**
-
-- Operate only in the water conditions and depth limits stated in the equipment manual.
-- Use only in water conditions and depths within the manufacturer and approved mission limits.
-- Keep the topside console, power cords, and electrical connections dry and protected from spray.
-- Monitor weather and sea conditions during open-water operations and stop when conditions exceed the approved mission limits.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-- A personal flotation device is required when working at the edge of a tank, quay, vessel, or open water.
-
-**Operational controls**
-
-- Two-person operation
-- Supervisor required
-- Plan, route, and supervise the tether or cable throughout operation.
-
-
 
 Keywords
 --------

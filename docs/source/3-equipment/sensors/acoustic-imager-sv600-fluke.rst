@@ -103,23 +103,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Use the imager only as specified for acoustic-signal measurements.
-   - Keep the PoE+ port de-energised until the RJ-45 plug is fully connected, route cables safely, and inspect connectors and insulation before each use.
-   - For emergency shutdown, disconnect the PoE+ network cable or de-energise the PoE port supplying the SV600.
-   - Do not use solvents on the housing or place objects heavier than approximately 5 kg on it.
-
 **Access and operational conditions**
 
 - Only trained and authorised personnel are allowed to operate the sensor. Mobile unit, can be deployed on a bench, tripod, or as a robot payload.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-- Do not use around explosive gases or vapours, in damp or wet environments, under direct water spray, or in corrosive atmospheres.
-- Store indoors in a clean, dry location.
-
 
 Related equipment & documentation
 ---------------------------------

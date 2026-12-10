@@ -96,26 +96,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Use certified IEEE 802.3at PoE+ switches, inspect the Vicon-supplied shielded Cat-5e leads, and keep ports de-energised until connection handshakes complete.
-   - Use approved mounting hardware for the approximately 1.6 kg cameras, verify fastener torque, and strain-relieve all cables.
-   - Avoid staring into the 850 nm infrared strobe emitters at close range and brief all visitors.
-   - Cameras and strobes warm during prolonged operation; maintain ventilation and do not touch heat sinks while powered.
-   - For emergency shutdown, stop capture in software and switch off the PoE+ switch; if it is unresponsive, unplug its mains cord and disconnect camera RJ-45 plugs only after the LEDs are dark.
-   - For storage, switch off PoE+, secure the leads, fit lens caps, place cameras in padded cases, and do not stack heavy objects on camera bodies.
-
 **Access and operational conditions**
 
 - The Vicon manuals are the definitive authority and must be reviewed before each use.
-
-**Environmental limits**
-
-- Operate indoors only.
-- Operate indoors with adequate ventilation and keep cameras, PoE equipment, and cabling dry and free of excessive dust.
-- Store cameras in padded cases in a dry, dust-free cabinet at -10 °C to 50 °C.
-
-- **Software licence:** Required.
 
 Related equipment & documentation
 ---------------------------------

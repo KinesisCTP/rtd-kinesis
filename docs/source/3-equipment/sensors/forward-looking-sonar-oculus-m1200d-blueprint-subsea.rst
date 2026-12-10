@@ -94,27 +94,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Assess acoustic image quality only with the sonar face submerged and aimed at a target.
-   - Keep the transducer face clean and unobstructed.
-   - Do not modify firmware or advanced ViewPoint settings without first recording the current model, serial, firmware, network, Gain Assist, and Gamma configuration.
-
 **Access and operational conditions**
 
 - Installed as part of the VideoRay Defender system. Defender operator training, supervision, launch/recovery controls, and the current Defender SOP and risk assessment apply.
-
-**Environmental limits**
-
-- Operate only in the water conditions and depth limits stated in the equipment manual.
-- Keep the sonar within its -5 °C to 35 °C operating range.
-- Follow the Defender system's limits for dry operation, deployment, recovery, and storage.
-
-**Operational controls**
-
-- Supervisor required
-- Use only while integrated with the VideoRay Defender system.
-
 
 Related equipment & documentation
 ---------------------------------

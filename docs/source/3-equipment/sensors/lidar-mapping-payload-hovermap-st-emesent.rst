@@ -112,31 +112,9 @@ Development repositories
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Use an approved external 12–54 V DC power source and inspect leads and connectors before use; only trained operators may connect or disconnect power.
-   - Keep hands, hair, and clothing clear of the continuously rotating sensor head, and use the protective cage for handheld operation.
-   - The unit contains Class 1 lasers; never open the sealed optical enclosure or stare into the aperture at close range.
-   - Control the approximately 1.6 kg dropped-load risk during handheld, robot-mounted, or drone-mounted operation.
-   - If the unit freezes, hold the power button for more than 10 seconds and disconnect the battery only after the LEDs are dark.
-   - For storage, disconnect the battery and fit the protective cap before placing the unit in its padded case.
-
 **Access and operational conditions**
 
 - Operations occur mainly inside the KINESIS CTP Lab with occasional outdoor field demonstrations. Only trained operators may connect power, start scans, or mount the unit on drones or vehicles.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-- Do not operate in rain or fog, despite the IP65 enclosure rating.
-- Operate at -10 °C to 45 °C and maintain at least 10 m separation from elevated electromagnetic-interference sources.
-- Store dry indoors at 10–30 °C in the padded case.
-
-**Operational controls**
-
-- Plan, route, and supervise the tether or cable throughout operation.
-
-- **Software licence:** Required.
 
 Related equipment & documentation
 ---------------------------------

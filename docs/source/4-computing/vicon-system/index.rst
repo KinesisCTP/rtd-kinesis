@@ -36,19 +36,6 @@ Specifications
 - **Marker type:** Retro-reflective spherical markers, various sizes
 - **Data output:** Vicon DataStream SDK, VRPN, C3D export
 
-Network Architecture
---------------------
-
-The Vicon system uses three distinct network paths:
-
-- **Camera network:** Two interconnected PoE+ switches connect and power the 24-camera array.
-  Switch 1 serves cameras 1–12 and Switch 2 serves cameras 13–24. The switches feed one active
-  host Ethernet link and remain isolated from general laboratory traffic.
-- :ref:`Hermes network <hermes-network>`: Dedicated position-data distribution from the Vicon
-  PC to approved clients.
-- :doc:`KINESIS CTP Network <../networks/index>`: General connectivity for data
-  export and remote access.
-
 .. _hermes-network:
 
 Hermes Network
@@ -61,10 +48,4 @@ general-purpose laboratory network.
 The Vicon PC receives camera data through the isolated camera network, reconstructs object
 positions in Vicon Tracker, and distributes the resulting position data to authorised Hermes
 clients through a dedicated network interface.
-
-- Use Hermes only for Vicon configuration, diagnosis, and position-data delivery.
-- Do not use Hermes for internet access, general robot control, file transfers, software
-  updates, or unrelated experiment traffic.
-- Use :doc:`Networks & Connectivity <../networks/index>` for ordinary laboratory connectivity.
-- Only authorised Vicon clients and users may connect.
 

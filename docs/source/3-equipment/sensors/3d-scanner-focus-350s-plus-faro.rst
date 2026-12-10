@@ -100,28 +100,9 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Do not open the housing; dangerously high voltages are present and servicing is limited to qualified personnel.
-   - Keep hands, tools, and loose clothing clear of the high-speed rotating mirror during scanning and until it stops.
-   - Use a flat, stable surface or tripod, maintain a 0.5 m exclusion zone, and never reach into the mirror cavity while powered.
-   - For outdoor use, power the scanner from its battery; do not operate while the external power supply is connected because its cable may contact the rotating scanner.
-   - Charge batteries only on the FARO PowerDock in a clear, ventilated area.
-   - Complete controlled shutdown before removing power or the battery, and never remove the SD card while the scanner indicates it is busy.
-
 **Access and operational conditions**
 
 - Only trained and authorised personnel are allowed to operate the sensor. Mobile unit, used on a tripod for indoor and outdoor scanning.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-- Use and handle the equipment in a clean, low-dust environment.
-- Use in a non-condensing environment and protect the scanner from rain, spray water, excessive dust, and strong magnetic or electrical fields.
-- Insert or remove batteries only in dry, dust-free conditions.
-
-- **Software licence:** Required.
-
 
 Keywords
 --------

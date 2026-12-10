@@ -173,15 +173,6 @@ Software & dependencies
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Primary hazards include high-speed propellers, lithium-battery fire, aircraft impact or falling from height, electromagnetic interference, and adverse weather.
-   - Do not fly over people, moving vehicles, or sensitive infrastructure.
-   - Outdoor operations require a GCAA drone pilot licence, and geofencing must prevent entry into forbidden areas.
-   - Use the controller Combination Stick Command (CSC) for emergency propeller shutdown.
-   - Follow the approved battery-charging procedure; never leave batteries unattended while charging or charge them near flammable materials.
-   - For long-term storage, power off the aircraft, disconnect the batteries, use a fireproof or LiPo-safe container inside the padded hard case, and charge or discharge the batteries every three months.
-
 **Access and operational conditions**
 
 - Only trained and authorised personnel may operate the drone. All operations must maintain visual line of sight (VLOS). Outdoor flights require a GCAA-issued drone pilot licence and prior EHS approval — no outdoor flight may proceed without EHS permit and no-fly zone verification.
@@ -189,24 +180,6 @@ Safety & operating limits
 **Approved operating area**
 
 - KINESIS CTP Arena and flight locations explicitly approved through the applicable NYUAD EHS and aviation-authority processes.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-- Do not fly in rain, heavy fog, or wind above the manufacturer and mission-approval limits.
-- Keep batteries and aircraft away from moisture, dust, direct sunlight, and temperature extremes during storage.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-- Safety goggles.
-
-**Operational controls**
-
-- Permit required
-
-
 
 Keywords
 --------

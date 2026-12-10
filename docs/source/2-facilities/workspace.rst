@@ -50,12 +50,6 @@ The Vicon Command Center sits at the boundary between the Workspace and Arena,
 providing a protected position for experiment monitoring and motion-capture
 control. See the :doc:`Arena <arena>` page for its location and role.
 
-Use :doc:`Networks & Connectivity
-</4-computing/networks/index>` for ordinary laboratory connectivity,
-robot control, file transfers, software updates, and research traffic. The
-:ref:`Hermes network <hermes-network>` is reserved for
-real-time Vicon position-data distribution.
-
 Charging Stations
 -----------------
 
@@ -93,8 +87,7 @@ Shared cabinets, shelves, and drawers hold equipment accessories, cables,
 chargers, adapters, mounting hardware, and other ancillary components.
 
 Work surfaces must be cleared after use, and all items returned to their
-assigned locations in accordance with
-General Policies.
+assigned locations.
 
 Workshop Tools
 --------------
@@ -142,11 +135,9 @@ and controlled experimental conditions.
 Planning Workspace Work
 -----------------------
 
-- Review General Policies for access, authorization, equipment,
-  battery, network, and data requirements.
-- Check the :doc:`equipment index </3-equipment/index>` and the relevant
-  equipment page for training, risk-assessment, attire, PPE, and operating
-  requirements.
+- Check the :doc:`equipment index </3-equipment/index>`, the relevant
+  equipment page, and its risk assessment for training, attire, PPE, and
+  operating requirements.
 - Keep desks, walkways, emergency equipment, charging stations, and assigned
   storage locations clear.
 - Move active robot or drone testing into the Arena whenever the activity

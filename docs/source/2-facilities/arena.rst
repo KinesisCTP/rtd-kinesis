@@ -107,7 +107,6 @@ Planning Arena Work
 
 - Review :doc:`Arena safety requirements <safety>` before operating robots or
   aerial systems inside the enclosure.
-- Check the relevant equipment page for training, risk-assessment, attire, PPE,
-  and operating requirements.
-- Follow General Policies for access, authorization, data, and
-  routine lab use.
+- Check the relevant equipment page and its risk assessment for training,
+  attire, PPE, and operating requirements.
+

@@ -133,22 +133,6 @@ Development repositories
 Safety & operating limits
 -------------------------
 
-.. warning::
-
-   - Operate only on the approved Service Road behind campus and Ring Road Amber Zones.
-   - Operate only from Monday to Thursday.
-   - Do not operate during peak traffic hours (07:00–09:00 and 15:00–17:00).
-   - Notify the DCS Command Centre before each experiment.
-   - A minimum of two researchers must be present, including one designated driver with a valid UAE licence and one perimeter watcher.
-   - Deploy warning signs and activate the installed warning strobe during operation.
-   - Do not exceed the 20 km/h operational speed limit.
-   - Keep a clear perimeter and do not allow anyone near the vehicle while the motor drives are enabled.
-   - Keep an operator seated whenever the vehicle is powered and safety has been restarted, and use the seat belts.
-   - Do not rely on the laser stop at higher speeds; it is configured for low-speed autonomous operation.
-   - Set the keyswitch to OFF and isolate main power before qualified personnel access the rear control cabinet.
-   - The battery system is high-current 48 V DC lead-acid; use only the provided charger and never cover the battery or charger while charging.
-   - Motor, controller, and brake components can exceed 80 °C; enforce a cool-down period before authorised maintenance inside the rear electronics bay.
-
 **Approved operating area**
 
 - Service Road behind campus (Amber Zone).
@@ -156,24 +140,6 @@ Safety & operating limits
 
 Operations outside the approved area require a submitted and approved
 `Robotics Review Committee (RRC) Mission Review Form <https://docs.google.com/forms/d/e/1FAIpQLSdj0OyfnCpAIcmQqXW_oNY_B6kJzBgunmGXpXxznvEGFAQ2Ew/viewform>`_ before the experiment begins.
-
-**Environmental limits**
-
-- Keep the equipment dry; do not operate it in rain, spray, or wet conditions.
-- Charge only in a well-ventilated area with the hood or doors open.
-- Do not operate in fog, sandstorms, or other low-visibility conditions.
-
-**Required attire and conditional PPE**
-
-- Long pants.
-- Closed-toed shoes.
-- Protective gloves are required only for authorised maintenance inside the isolated rear electronics bay after hot components have cooled sufficiently for the task.
-
-**Operational controls**
-
-- Two-person operation
-
-
 
 Keywords
 --------
