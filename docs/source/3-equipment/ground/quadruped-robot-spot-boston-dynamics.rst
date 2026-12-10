@@ -78,6 +78,59 @@ Specifications
    * - **Built-in depth range**
      - 2 m
 
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **Body perception cameras**: five stereo camera systems (front-left, front-right, left, right, rear) for obstacle avoidance, fiducial detection, and navigation (`manufacturer page <https://dev.bostondynamics.com/docs/concepts/about_spot>`__)
+
+  - Greyscale fisheye imaging, stereo depth, and Class 1 infrared pattern projection
+  - 360° horizontal optical coverage; depth field of view approximately 90° per camera
+  - Depth range approximately 2 m (Spot Instructions for Use v2.2.0)
+  - Requires more than 2 lux of ambient light
+
+- **Spot EAP 2 LiDAR: Velodyne VLP-16**: part of the Spot EAP 2 (Enhanced Autonomy Payload) for LiDAR-assisted localization and Autowalk navigation in large or visually sparse spaces (`manufacturer page <https://ouster.com/products/hardware/vlp-16>`__)
+
+  - 16 channels; 360° horizontal x 30° vertical field of view
+  - Up to 100 m range; ±3 cm accuracy
+  - Up to approximately 600,000 points/s; 5 to 20 Hz rotation
+
+- **Spot EAP 2 computer: Spot CORE I/O**: onboard computer for autonomy, data processing, and custom applications (`manufacturer page <https://bostondynamics.com/products/payload/spot-eap-2/>`__)
+
+  - NVIDIA Jetson Xavier NX: 6-core ARM CPU, 384-core Volta GPU with 48 Tensor cores, 16 GB memory
+  - 512 GB SSD
+  - Gigabit Ethernet (2-port switch), 2x USB 3.1, USB-C
+  - Regulated payload power: 24 V / 50 W, 12 V / 50 W, 5 V / 30 W
+  - IP54
+
+- **Payload interface**: two mirrored payload ports on the back and M5 T-slot mounting rails
+
+  - Up to 150 W per port, with Ethernet data
+  - 14 kg total mounted-payload limit for all attachments together
+
+
+
+**Optional and interchangeable payloads**
+
+- **Spot GXP (General Expansion Payload), two in the lab**: mounts on a payload port and breaks out regulated power and Ethernet for custom sensors and computers (`manufacturer page <https://bostondynamics.com/products/payload/spot-gxp/>`__)
+
+  - Regulated 5 V, 12 V and 24 V outputs (12 V / 24 V up to 150 W; 5 V up to 10 W)
+  - RJ45 Ethernet and HD15 power connector
+  - 5 V TTL PPS time-sync output
+  - 430 g
+
+
+**Compatible payload equipment**
+
+- :doc:`Acoustic Imager - SV600 - Fluke </3-equipment/sensors/acoustic-imager-sv600-fluke>`
+- :doc:`LiDAR Mapping Payload - Hovermap ST - Emesent </3-equipment/sensors/lidar-mapping-payload-hovermap-st-emesent>`
+- :doc:`Thermal/Visual Camera - WIRIS Pro SC - Workswell </3-equipment/sensors/thermalvisual-camera-wiris-prosc-workswell>`
+
+.. note::
+
+   Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
+
 Typical workflows
 -----------------
 
@@ -144,17 +197,11 @@ Operations outside the approved area require a submitted and approved
 - Supervisor required
 
 
-Related equipment & documentation
----------------------------------
-
-- **Compatible equipment:** :doc:`Acoustic Imager - SV600 - Fluke </3-equipment/sensors/acoustic-imager-sv600-fluke>`
-- **Compatible equipment:** :doc:`LiDAR Mapping Payload - Hovermap ST - Emesent </3-equipment/sensors/lidar-mapping-payload-hovermap-st-emesent>`
-- **Compatible equipment:** :doc:`Thermal/Visual Camera - WIRIS Pro SC - Workswell </3-equipment/sensors/thermalvisual-camera-wiris-prosc-workswell>`
 
 Keywords
 --------
 
-``mobile robot`` · ``quadruped`` · ``ground robot`` · ``inspection`` · ``indoor`` · ``outdoor`` · ``autonomous`` · ``Spot`` · ``legged``
+``mobile robot`` · ``quadruped`` · ``ground robot`` · ``inspection`` · ``indoor`` · ``outdoor`` · ``autonomous`` · ``Spot`` · ``legged`` · ``LiDAR``
 
 
 .. include:: /_includes/contact-lab-manager.inc

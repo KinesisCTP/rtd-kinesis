@@ -82,6 +82,72 @@ Specifications
    * - **Sensing modalities**
      - RGB, GPS
 
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **FPV camera**: forward camera for pilot situational awareness (`manufacturer page <https://enterprise.dji.com/matrice-300/specs>`__)
+
+  - 960p, 145° field of view, 30 fps
+
+- **Obstacle sensing**: binocular vision and infrared time-of-flight sensors on all six sides (`manufacturer page <https://enterprise.dji.com/matrice-300/specs>`__)
+
+  - Vision: 0.7 to 40 m forward, backward, left and right; 0.6 to 30 m up and down (needs more than 15 lux)
+  - Infrared time-of-flight: 0.1 to 8 m, 30° field of view
+
+- **Built-in RTK positioning**: dual-antenna RTK module with multi-constellation GNSS
+
+  - Hover accuracy ±0.1 m vertical and horizontal with RTK
+
+- **Payload interface**: DJI gimbal ports and an Onboard SDK (OSDK) port
+
+  - Single downward gimbal as standard; dual downward and upward gimbals with the connectors below
+  - OSDK port: 24 V, 4 A
+  - 2.7 kg maximum payload; 55 min maximum flight time without payload
+
+
+
+**Optional and interchangeable payloads**
+
+- **DJI Zenmuse H20T**: quad-sensor gimbal camera for inspection and mapping (`manufacturer page <https://enterprise.dji.com/zenmuse-h20-series/specs>`__)
+
+  - Zoom camera: 20 MP 1/1.7-inch CMOS, 23x hybrid optical zoom, up to 200x
+  - Wide camera: 12 MP 1/2.3-inch CMOS, 82.9° diagonal field of view
+  - Radiometric thermal camera: 640 x 512 uncooled VOx, -40 to 150 °C (high gain) or -40 to 550 °C (low gain)
+  - Laser rangefinder: 3 to 1200 m, ±(0.2 m + 0.15% of distance)
+  - 828 g
+
+- **DJI CSM Radar**: top-mounted circular-scanning millimetre-wave radar that adds all-round obstacle detection, including thin obstacles such as wires and branches, in darkness, dust, or fog (`manufacturer page <https://dl.djicdn.com/downloads/matrice-300/20210203%20/CSM_Radar_Product_Information.pdf>`__)
+
+  - Detection range 1.5 to 30 m (about 15 m on strongly reflective and 10 m on weakly reflective objects)
+  - 360° horizontal; ±15° vertical
+
+- **DJI OSDK Expansion Module**: top-mounted adapter that exposes the Onboard SDK port so a companion computer or custom sensor can be powered, read flight telemetry, and command the aircraft (`manufacturer page <https://dl.djicdn.com/downloads/matrice-300/20210702/OSDK_Expansion_Module_Product_Information20210702.pdf>`__)
+
+  - OSDK port plus two I/O ports (time sync, UART at 3.3 V)
+  - Power from the aircraft OSDK port: 24 V, 4 A (96 W)
+  - USB connection to an onboard computer such as DJI Manifold 2
+
+- **DJI dual-gimbal and upward-gimbal connectors**: enable two downward payloads and one upward payload at the same time
+
+- **DJI D-RTK 2 High-Precision GNSS Mobile Station**: ground base station for centimetre-level RTK positioning (`manufacturer page <https://www.dji.com/d-rtk-2/info>`__)
+
+  - GPS, BeiDou, GLONASS and Galileo (multi-frequency)
+  - RTK accuracy 1 cm + 1 ppm horizontal, 2 cm + 1 ppm vertical (RMS)
+  - IP65
+
+
+**Compatible payload equipment**
+
+- :doc:`Hyperspectral Camera - microHSI 410 SHARK - Corning </3-equipment/sensors/hyperspectral-camera>`
+- :doc:`LiDAR Mapping Payload - Hovermap ST - Emesent </3-equipment/sensors/lidar-mapping-payload-hovermap-st-emesent>`
+- :doc:`Thermal/Visual Camera - WIRIS Pro SC - Workswell </3-equipment/sensors/thermalvisual-camera-wiris-prosc-workswell>`
+
+.. note::
+
+   Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
+
 Typical workflows
 -----------------
 
@@ -141,11 +207,6 @@ Safety & operating limits
 - Permit required
 
 
-Related equipment & documentation
----------------------------------
-
-- **Compatible equipment:** :doc:`LiDAR Mapping Payload - Hovermap ST - Emesent </3-equipment/sensors/lidar-mapping-payload-hovermap-st-emesent>`
-- **Compatible equipment:** :doc:`Thermal/Visual Camera - WIRIS Pro SC - Workswell </3-equipment/sensors/thermalvisual-camera-wiris-prosc-workswell>`
 
 Keywords
 --------

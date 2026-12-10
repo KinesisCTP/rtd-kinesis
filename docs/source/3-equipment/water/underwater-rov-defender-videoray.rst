@@ -39,7 +39,7 @@ Underwater ROV - Defender - VideoRay
 Overview
 --------
 
-The VideoRay Mission Specialist Defender is a professional-grade tethered ROV designed for open-water inspection and intervention missions — suitable for harbours, docks, rivers, reservoirs, and offshore environments. Rated to 400 m depth with a 500 m tether and 26.7 kgf thrust (6-DOF). Carries cameras, sonar, and optional accessories (DVL, USBL, manipulator). Preferred platform for any mission in exposed or open bodies of water.
+The VideoRay Mission Specialist Defender is a professional-grade tethered ROV designed for open-water inspection and intervention missions — suitable for harbours, docks, rivers, reservoirs, and offshore environments. Rated to 400 m depth with a 300 m tether and 26.7 kgf thrust (6-DOF). Carries cameras, sonar, and optional accessories (DVL, USBL, manipulator). Preferred platform for any mission in exposed or open bodies of water.
 
 Specifications
 --------------
@@ -70,7 +70,7 @@ Specifications
    * - **Maximum depth**
      - 400 m
    * - **Tether length**
-     - 500 m
+     - 300 m
    * - **Operating environment**
      - Indoor and outdoor
    * - **Sensing modalities**
@@ -81,6 +81,54 @@ Specifications
      - 25 fps
    * - **Output formats**
      - H.264
+
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **Forward HD camera**: tilting main camera (`manufacturer page <https://download.videoray.com/documentation/mss/html_defender/specs_camera_hd.html>`__)
+
+  - 1920 x 1080 video at 25 fps; 13 MP stills
+  - 16x zoom; autofocus; 85° internal tilt; 80° horizontal field of view
+
+- **Dual LED lights** (`manufacturer page <https://videoray.com/wp-content/uploads/2025_SpecSheet_Defender-2.0.1.pdf>`__)
+
+  - Two independent LED arrays, up to 7,600 lm each
+  - 60° spot or 110° flood; 3000 K
+
+- **Navigation package: Nortek DVL (Doppler velocity log), ROV GPS and autopilot**: station keeping, dynamic positioning, and automatic heading, depth and altitude control (`manufacturer page <https://www.nortekgroup.com/products/dvl-1000-300m>`__)
+
+  - DVL: 1 MHz, 300 m depth rating, bottom tracking from 0.1 to 75 m altitude (Nortek DVL1000-300m specifications)
+  - Single-ping precision 0.8 cm/s at 1.5 m/s; up to 8 Hz
+
+- **Submersible four-port Ethernet hub**: expansion for additional subsea sensors
+
+
+- :doc:`Forward-Looking Sonar - Oculus M1200d - Blueprint Subsea </3-equipment/sensors/forward-looking-sonar-oculus-m1200d-blueprint-subsea>` (installed component with its own page)
+
+**Optional and interchangeable payloads**
+
+- **Two Reach Robotics Alpha 5 manipulators**: five-function arms in right- and left-side configuration, each with an RM-5201 master arm controller
+
+  - 400 mm reach; 2 kg lift; 300 m depth rating
+
+- **Downward-facing camera: Atlantas Marine Storm IP**: secondary camera with its own light, mountable under the vehicle (`manufacturer page <https://www.atlantasmarine.com/product/storm-ip/>`__)
+
+  - 2560 x 1440, 1080p or 720p at 25/30 fps (H.264 over IP)
+  - 77° diagonal field of view in water; 0.2 lux
+
+- **Green laser scaler**: two parallel lasers at a fixed spacing that project two dots into the camera view as a scale reference for measuring objects and defects (`manufacturer page <https://kb.videoray.com/wp-content/uploads/2023/02/WI-72920-LASER_SCALAR.pdf>`__)
+
+  - 3 in (about 76 mm) between the beams
+  - Powered from the vehicle's 12 V supply
+
+- **Mission Specialist EOD accessory skid**: mounts tools and additional equipment under the vehicle
+
+
+.. note::
+
+   Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
 
 Typical workflows
 -----------------
@@ -140,10 +188,6 @@ Safety & operating limits
 - Plan, route, and supervise the tether or cable throughout operation.
 
 
-Related equipment & documentation
----------------------------------
-
-- **Component or accessory:** :doc:`Forward-Looking Sonar - Oculus M1200d - Blueprint Subsea </3-equipment/sensors/forward-looking-sonar-oculus-m1200d-blueprint-subsea>`
 
 Keywords
 --------

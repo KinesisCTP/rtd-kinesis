@@ -84,9 +84,42 @@ Specifications
    * - **Maximum knee-joint torque**
      - 120 N·m
    * - **Sensor type**
-     - 3D LiDAR and depth camera
-   * - **Included accessories**
-     - 2 Unitree Dex3-1 force-controlled three-fingered hands with tactile sensor arrays
+     - Livox MID-360 3D LiDAR and Intel RealSense D435i depth camera
+
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **Livox Mid-360 3D LiDAR** (`manufacturer page <https://www.livoxtech.com/mid-360/specs>`__)
+
+  - 360° horizontal x 59° vertical (-7° to 52°) field of view
+  - 40 m at 10% / 70 m at 80% reflectivity; 0.1 m minimum
+  - 200,000 points/s at 10 Hz; ≤2 cm at 10 m
+  - Built-in IMU
+
+- **Intel RealSense D435i depth camera** (`manufacturer page <https://www.realsenseai.com/products/depth-camera-d435i/>`__)
+
+  - Stereo depth up to 1280 x 720 at up to 90 fps; ideal range 0.3 to 3 m
+  - Depth field of view 87° x 58°
+  - RGB 1920 x 1080 at 30 fps
+  - Built-in IMU
+
+- **Two Unitree Dex3-1 dexterous hands**: force-controlled three-fingered hands with tactile sensing (`manufacturer page <https://www.unitree.com/Dex3-1>`__)
+
+  - 7 DOF per hand (thumb 3, index 2, middle 2)
+  - 33 tactile sensors per hand, 10 to 2500 g range
+  - Fingertip repeatability ±2 mm; 710 g per hand
+
+
+
+**Compatible payload equipment**
+
+- :doc:`Dexterous Hand - RH56 - Inspire Robots </3-equipment/ground/dexterous-hand-rh56-inspire-robots>`
+
+.. note::
+
+   Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
 
 Typical workflows
 -----------------
@@ -140,10 +173,6 @@ Operations outside the approved area require a submitted and approved
 - Closed-toed shoes.
 
 
-Related equipment & documentation
----------------------------------
-
-- **Compatible equipment:** :doc:`Dexterous Hand - RH56 - Inspire Robots </3-equipment/ground/dexterous-hand-rh56-inspire-robots>`
 
 Keywords
 --------

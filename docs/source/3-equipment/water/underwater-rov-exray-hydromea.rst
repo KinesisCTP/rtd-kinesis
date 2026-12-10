@@ -94,6 +94,26 @@ Specifications
    * - **Role assignment**
      - Dynamic by tether connection and installed Docking Station or Docking Rail
 
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **Camera and lighting on each ROV body** (`manufacturer page <https://files.hydromea.com/exray/EXRAY_Technical_Specifications.pdf>`__)
+
+  - FHD video at 24 fps; FHD, 4K or RAW stills
+  - 110° horizontal field of view; ±70° tilt; 2.5 to 3x optical zoom
+  - Adjustable LED lighting up to 4,800 lm
+
+
+
+**Optional and interchangeable payloads**
+
+- **Docking Station payload**: powered and cabled; makes the tethered body the primary relay
+
+- **Docking Rail payload**: passive; lets the second body operate as the tetherless FLYOUT over the LUMA optical link
+
+
 Typical workflows
 -----------------
 

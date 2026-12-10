@@ -98,6 +98,27 @@ Specifications
    * - **Sensing modalities**
      - RGB, GPS
 
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **Hasselblad L1D-20c camera**: integrated camera on a 3-axis gimbal (`manufacturer page <https://www.dji.com/mavic-2/info>`__)
+
+  - 1-inch CMOS, 20 MP; 28 mm equivalent, about 77° field of view, f/2.8 to f/11
+  - Stills 5472 x 3648; video 4K (3840 x 2160) at 30 fps; 10-bit Dlog-M and HLG
+
+- **Omnidirectional obstacle sensing**: vision and infrared sensors around the aircraft (`manufacturer page <https://www.dji.com/mavic-2/info>`__)
+
+  - Forward 0.5 to 20 m; backward 0.5 to 16 m; downward 0.5 to 11 m; sides 0.5 to 10 m
+  - Upward infrared 0.1 to 8 m
+
+- **GPS + GLONASS positioning**
+
+- The camera is integrated; the aircraft has no manufacturer-rated external payload interface.
+
+
+
 Typical workflows
 -----------------
 

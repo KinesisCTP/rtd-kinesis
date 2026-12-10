@@ -80,6 +80,9 @@ together.
    * - Humanoid Robots (H1-2 & G1)
      - Risk Assessment - Humanoid Robot Demonstration (3202RA)
      - `Open PDF <../_static/onboarding-documents/bfb0156c60a9d7270e9610f31c389eeb71674806401ee26140f82ac2b4b56f66.pdf>`__
+   * - Hyperspectral Camera - microHSI 410 SHARK - Corning
+     - Risk Assessment - Corning microHSI Hyperspectral Camera (3247RA)
+     - `Open PDF <../_static/onboarding-documents/ca811b808258be4226829fc75dc849065bf1b6f6461c0fda83697d8de4b6d379.pdf>`__
    * - LiDAR Mapping Payload - Hovermap ST - Emesent
      - Risk Assessment - Emesent Hovermap ST LiDAR Mapping Payload (3246RA)
      - `Open PDF <../_static/onboarding-documents/7ba5ded2ba3693d0599c17a67c72c43bb531ea981cf74fc52ed19715e77c237a.pdf>`__

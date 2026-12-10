@@ -70,6 +70,25 @@ Specifications
    * - **Operating environment**
      - Indoor
 
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **Joint torque sensors in all seven axes**: collision detection, hand guiding, and compliant control (`manufacturer page <https://www.kuka.com/en-de/products/robot-systems/industrial-robots/lbr-iiwa>`__)
+
+  - Axis-specific torque accuracy ±2% of maximum torque
+
+
+
+**Compatible payload equipment**
+
+- :doc:`Robotic Gripper - 3-Finger Adaptive - Robotiq </3-equipment/ground/robotic-gripper-3-finger-adaptive-robotiq>`
+
+.. note::
+
+   Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
+
 Typical workflows
 -----------------
 
@@ -124,10 +143,6 @@ Operations outside the approved area require a submitted and approved
 - Closed-toed shoes.
 
 
-Related equipment & documentation
----------------------------------
-
-- **Compatible equipment:** :doc:`Robotic Gripper - 3-Finger Adaptive - Robotiq </3-equipment/ground/robotic-gripper-3-finger-adaptive-robotiq>`
 
 Keywords
 --------

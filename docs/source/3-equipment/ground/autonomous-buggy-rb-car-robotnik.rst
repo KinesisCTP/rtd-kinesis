@@ -78,6 +78,30 @@ Specifications
    * - **Operating environment**
      - Outdoor
 
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **SICK LMS511-10100 PRO 2D LiDAR**: front-mounted outdoor scanner with heating; used for obstacle detection, not as a certified safety function (`manufacturer page <https://www.sick.com/ag/en/catalog/products/lidar-and-radar-sensors/lidar-sensors/lms5xx/lms511-10100-pro/p/p215941>`__)
+
+  - 190° field of view; scan frequency 25 to 100 Hz
+  - Short-range (PRO SR) variant, up to 80 m; about 40 m at 10% remission
+  - Ethernet; IP67; 24 V DC; -30 to +50 °C operating temperature
+
+- **u-blox ZED-F9P GNSS receiver (C099-F9P board)**: multi-band, RTK-capable positioning; puck antenna with ground plate mounted on the roof bar (`manufacturer page <https://www.u-blox.com/en/product/zed-f9p-module>`__)
+
+  - GPS, GLONASS, Galileo and BeiDou concurrently
+  - RTK accuracy 0.01 m + 1 ppm (CEP); update rate up to 20 Hz
+
+- **Inertial measurement unit (IMU)**
+
+
+
+.. note::
+
+   Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
+
 Typical workflows
 -----------------
 

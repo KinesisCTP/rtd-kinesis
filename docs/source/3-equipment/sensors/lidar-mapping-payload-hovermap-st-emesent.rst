@@ -80,6 +80,10 @@ Specifications
    * - **Output formats**
      - .las, .laz, .ply, .dxf, .e57
 
+.. note::
+
+   This payload is not tied to a single platform. Depending on project needs, it can be adapted to other KINESIS robots, vehicles, or drones with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
+
 Typical workflows
 -----------------
 

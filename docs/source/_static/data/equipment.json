@@ -375,7 +375,8 @@
         ],
         "compute_software_deps": [
           "Web browser (Chrome, Firefox, Edge, Safari)"
-        ]
+        ],
+        "payload_customization": "payload"
       },
       "constraints": {
         "notes": [
@@ -460,7 +461,32 @@
         "compute_software_deps": [
           "ROS",
           "Ubuntu 20.04"
-        ]
+        ],
+        "installed_payloads": [
+          {
+            "name": "SICK LMS511-10100 PRO 2D LiDAR",
+            "details": "front-mounted outdoor scanner with heating; used for obstacle detection, not as a certified safety function",
+            "specs": [
+              "190° field of view; scan frequency 25 to 100 Hz",
+              "Short-range (PRO SR) variant, up to 80 m; about 40 m at 10% remission",
+              "Ethernet; IP67; 24 V DC; -30 to +50 °C operating temperature"
+            ],
+            "url": "https://www.sick.com/ag/en/catalog/products/lidar-and-radar-sensors/lidar-sensors/lms5xx/lms511-10100-pro/p/p215941"
+          },
+          {
+            "name": "u-blox ZED-F9P GNSS receiver (C099-F9P board)",
+            "details": "multi-band, RTK-capable positioning; puck antenna with ground plate mounted on the roof bar",
+            "specs": [
+              "GPS, GLONASS, Galileo and BeiDou concurrently",
+              "RTK accuracy 0.01 m + 1 ppm (CEP); update rate up to 20 Hz"
+            ],
+            "url": "https://www.u-blox.com/en/product/zed-f9p-module"
+          },
+          {
+            "name": "Inertial measurement unit (IMU)"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -707,10 +733,8 @@
           "other"
         ],
         "system_composition": [
-          "Visual inspection payload (built-in 4K camera, thermal camera, and lighting)",
-          "Surveying LiDAR payload (Ouster OS0 128-beam)",
-          "UT payload in light configuration (Cygnus Instruments dual-element probe)",
-          "High-capacity batteries",
+          "Aircraft with collision-tolerant carbon protective cage",
+          "Standard and high-capacity batteries",
           "Remote controller with tablet"
         ],
         "typical_workflows": [
@@ -726,6 +750,61 @@
           "Inspector 5",
           "FARO Connect",
           "Flyability SDK (autoassess_flya_tools)"
+        ],
+        "installed_payloads": [
+          {
+            "name": "Visual inspection camera",
+            "details": "4K camera on a 180° tiltable pod",
+            "specs": [
+              "12.3 MP 1/2.3-inch CMOS; 4K video at 30 fps; 12 MP photos",
+              "2.71 mm focal length; ground sampling distance down to 0.18 mm/pixel"
+            ],
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media"
+          },
+          {
+            "name": "Radiometric thermal camera: FLIR Lepton 3.5",
+            "specs": [
+              "160 x 120 pixels, 9 fps",
+              "Thermal sensitivity 50 mK or better; accuracy ±5 °C or ±5%"
+            ],
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media"
+          },
+          {
+            "name": "Inspection lighting",
+            "specs": [
+              "16,000 lm; normal, dust-proof and oblique lighting modes"
+            ],
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media"
+          },
+          {
+            "name": "Surveying LiDAR payload: Ouster OS0-128 Rev 7",
+            "details": "real-time SLAM stabilization and survey-grade point clouds (LAZ, LAS or E57 via FARO Connect); also usable for handheld scanning",
+            "specs": [
+              "128 channels; 360° horizontal x 90.8° vertical field of view",
+              "Up to 100 m range on the Elios 3; ±6 mm (1σ) point accuracy",
+              "1,310,720 points/s",
+              "Flight time with the payload about 9 min"
+            ],
+            "url": "https://knowledge.flyability.com/aircraft/elios-3/elios-3-payload/surveying-payload/surveying-payload-technical-specifications"
+          },
+          {
+            "name": "Navigation cameras and IMU",
+            "details": "visual-inertial odometry (VIO) cameras that, with the LiDAR SLAM, stabilize flight in GPS-denied spaces",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media"
+          }
+        ],
+        "optional_payloads": [
+          {
+            "name": "UT (ultrasonic thickness) payload, light configuration",
+            "details": "contact thickness measurement with a Cygnus Instruments dual-element probe",
+            "specs": [
+              "Single-echo, echo-to-echo and multiple-echo (deep coat) modes; ±0.1 mm or 0.1% of thickness",
+              "Live A-scans and location-tagged readings",
+              "Probes: 7.5, 5 and 2 MHz twin crystal; 2.25 MHz single crystal",
+              "About 7 min flight time with the UT payload mounted"
+            ],
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2FoO29e3k4HlbSpogsUG9t%2FElios%203%20UT%20Payload%20Technical%20Specifications%20v1.2.pdf?alt=media"
+          }
         ]
       },
       "constraints": {
@@ -823,7 +902,90 @@
         "compute_software_deps": [
           "DJI Pilot 2",
           "DJI Assistant 2 (Enterprise Series)"
-        ]
+        ],
+        "installed_payloads": [
+          {
+            "name": "FPV camera",
+            "details": "forward camera for pilot situational awareness",
+            "specs": [
+              "960p, 145° field of view, 30 fps"
+            ],
+            "url": "https://enterprise.dji.com/matrice-300/specs"
+          },
+          {
+            "name": "Obstacle sensing",
+            "details": "binocular vision and infrared time-of-flight sensors on all six sides",
+            "specs": [
+              "Vision: 0.7 to 40 m forward, backward, left and right; 0.6 to 30 m up and down (needs more than 15 lux)",
+              "Infrared time-of-flight: 0.1 to 8 m, 30° field of view"
+            ],
+            "url": "https://enterprise.dji.com/matrice-300/specs"
+          },
+          {
+            "name": "Built-in RTK positioning",
+            "details": "dual-antenna RTK module with multi-constellation GNSS",
+            "specs": [
+              "Hover accuracy ±0.1 m vertical and horizontal with RTK"
+            ]
+          },
+          {
+            "name": "Payload interface",
+            "details": "DJI gimbal ports and an Onboard SDK (OSDK) port",
+            "specs": [
+              "Single downward gimbal as standard; dual downward and upward gimbals with the connectors below",
+              "OSDK port: 24 V, 4 A",
+              "2.7 kg maximum payload; 55 min maximum flight time without payload"
+            ]
+          }
+        ],
+        "optional_payloads": [
+          {
+            "name": "DJI Zenmuse H20T",
+            "details": "quad-sensor gimbal camera for inspection and mapping",
+            "specs": [
+              "Zoom camera: 20 MP 1/1.7-inch CMOS, 23x hybrid optical zoom, up to 200x",
+              "Wide camera: 12 MP 1/2.3-inch CMOS, 82.9° diagonal field of view",
+              "Radiometric thermal camera: 640 x 512 uncooled VOx, -40 to 150 °C (high gain) or -40 to 550 °C (low gain)",
+              "Laser rangefinder: 3 to 1200 m, ±(0.2 m + 0.15% of distance)",
+              "828 g"
+            ],
+            "url": "https://enterprise.dji.com/zenmuse-h20-series/specs"
+          },
+          {
+            "name": "DJI CSM Radar",
+            "details": "top-mounted circular-scanning millimetre-wave radar that adds all-round obstacle detection, including thin obstacles such as wires and branches, in darkness, dust, or fog",
+            "specs": [
+              "Detection range 1.5 to 30 m (about 15 m on strongly reflective and 10 m on weakly reflective objects)",
+              "360° horizontal; ±15° vertical"
+            ],
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20210203%20/CSM_Radar_Product_Information.pdf"
+          },
+          {
+            "name": "DJI OSDK Expansion Module",
+            "details": "top-mounted adapter that exposes the Onboard SDK port so a companion computer or custom sensor can be powered, read flight telemetry, and command the aircraft",
+            "specs": [
+              "OSDK port plus two I/O ports (time sync, UART at 3.3 V)",
+              "Power from the aircraft OSDK port: 24 V, 4 A (96 W)",
+              "USB connection to an onboard computer such as DJI Manifold 2"
+            ],
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20210702/OSDK_Expansion_Module_Product_Information20210702.pdf"
+          },
+          {
+            "name": "DJI dual-gimbal and upward-gimbal connectors",
+            "details": "enable two downward payloads and one upward payload at the same time"
+          },
+          {
+            "name": "DJI D-RTK 2 High-Precision GNSS Mobile Station",
+            "details": "ground base station for centimetre-level RTK positioning",
+            "specs": [
+              "GPS, BeiDou, GLONASS and Galileo (multi-frequency)",
+              "RTK accuracy 1 cm + 1 ppm horizontal, 2 cm + 1 ppm vertical (RMS)",
+              "IP65"
+            ],
+            "url": "https://www.dji.com/d-rtk-2/info"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -938,6 +1100,30 @@
         "compute_software_deps": [
           "DJI GO 4",
           "DJI Assistant 2"
+        ],
+        "installed_payloads": [
+          {
+            "name": "Hasselblad L1D-20c camera",
+            "details": "integrated camera on a 3-axis gimbal",
+            "specs": [
+              "1-inch CMOS, 20 MP; 28 mm equivalent, about 77° field of view, f/2.8 to f/11",
+              "Stills 5472 x 3648; video 4K (3840 x 2160) at 30 fps; 10-bit Dlog-M and HLG"
+            ],
+            "url": "https://www.dji.com/mavic-2/info"
+          },
+          {
+            "name": "Omnidirectional obstacle sensing",
+            "details": "vision and infrared sensors around the aircraft",
+            "specs": [
+              "Forward 0.5 to 20 m; backward 0.5 to 16 m; downward 0.5 to 11 m; sides 0.5 to 10 m",
+              "Upward infrared 0.1 to 8 m"
+            ],
+            "url": "https://www.dji.com/mavic-2/info"
+          },
+          {
+            "name": "GPS + GLONASS positioning"
+          },
+          "The camera is integrated; the aircraft has no manufacturer-rated external payload interface."
         ]
       },
       "constraints": {
@@ -1248,7 +1434,7 @@
         "battery_life_min": "approximately 120",
         "arm_load": "approximately 3 kg maximum",
         "max_knee_torque_nm": 120,
-        "sensor_type": "3D LiDAR and depth camera",
+        "sensor_type": "Livox MID-360 3D LiDAR and Intel RealSense D435i depth camera",
         "sensing_modality": [
           "depth_camera",
           "lidar"
@@ -1262,9 +1448,39 @@
           "Unitree SDK",
           "ROS/ROS2"
         ],
-        "included_accessories": [
-          "2 Unitree Dex3-1 force-controlled three-fingered hands with tactile sensor arrays"
-        ]
+        "installed_payloads": [
+          {
+            "name": "Livox Mid-360 3D LiDAR",
+            "specs": [
+              "360° horizontal x 59° vertical (-7° to 52°) field of view",
+              "40 m at 10% / 70 m at 80% reflectivity; 0.1 m minimum",
+              "200,000 points/s at 10 Hz; ≤2 cm at 10 m",
+              "Built-in IMU"
+            ],
+            "url": "https://www.livoxtech.com/mid-360/specs"
+          },
+          {
+            "name": "Intel RealSense D435i depth camera",
+            "specs": [
+              "Stereo depth up to 1280 x 720 at up to 90 fps; ideal range 0.3 to 3 m",
+              "Depth field of view 87° x 58°",
+              "RGB 1920 x 1080 at 30 fps",
+              "Built-in IMU"
+            ],
+            "url": "https://www.realsenseai.com/products/depth-camera-d435i/"
+          },
+          {
+            "name": "Two Unitree Dex3-1 dexterous hands",
+            "details": "force-controlled three-fingered hands with tactile sensing",
+            "specs": [
+              "7 DOF per hand (thumb 3, index 2, middle 2)",
+              "33 tactile sensors per hand, 10 to 2500 g range",
+              "Fingertip repeatability ±2 mm; 710 g per hand"
+            ],
+            "url": "https://www.unitree.com/Dex3-1"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -1357,7 +1573,30 @@
         "compute_software_deps": [
           "Unitree SDK",
           "ROS/ROS2"
-        ]
+        ],
+        "installed_payloads": [
+          {
+            "name": "Livox Mid-360 3D LiDAR",
+            "specs": [
+              "360° horizontal x 59° vertical (-7° to 52°) field of view",
+              "40 m at 10% / 70 m at 80% reflectivity; 0.1 m minimum",
+              "200,000 points/s at 10 Hz; ≤2 cm at 10 m",
+              "Built-in IMU"
+            ],
+            "url": "https://www.livoxtech.com/mid-360/specs"
+          },
+          {
+            "name": "Intel RealSense D435i depth camera",
+            "specs": [
+              "Stereo depth up to 1280 x 720 at up to 90 fps; ideal range 0.3 to 3 m",
+              "Depth field of view 87° x 58°",
+              "RGB 1920 x 1080 at 30 fps",
+              "Built-in IMU"
+            ],
+            "url": "https://www.realsenseai.com/products/depth-camera-d435i/"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -1390,6 +1629,65 @@
         "section": "ground",
         "slug": "humanoid-robot-h1-unitree",
         "page_kind": "standalone"
+      }
+    },
+    {
+      "equipment_id": "8a44b18c-dd10-454c-8899-8758ad436654",
+      "name": "Hyperspectral Camera - microHSI 410 SHARK - Corning",
+      "manufacturer": "Corning Specialty Materials",
+      "model": "microHSI 410 SHARK",
+      "category": "sensor",
+      "item_class": "Camera",
+      "item_type": "equipment",
+      "location": "C3.B2.029.E (KINESIS CTP)",
+      "qty": 1,
+      "active": true,
+      "short_description": "The Corning microHSI 410 SHARK is a compact push-broom VNIR hyperspectral imaging system for UAV and remote-sensing workflows. It captures spatially resolved spectral data from 400 to 1000 nm and includes onboard processing, storage, GPS, and inertial navigation.",
+      "availability_notes": "Currently configured as a payload on the DJI Matrice 300 RTK. An equipment-specific SOP is in preparation; contact the KINESIS team to plan use.",
+      "risk_assessment_required": true,
+      "primary_contact": "Samuel A. Prieto",
+      "training_required": true,
+      "training_link": null,
+      "image_filename": "405_hyperspectral-camera.png",
+      "tags": [
+        "hyperspectral",
+        "camera",
+        "spectral analysis",
+        "remote sensing",
+        "multispectral",
+        "imaging"
+      ],
+      "capabilities": {
+        "sensing_modality": [
+          "hyperspectral",
+          "VNIR",
+          "gps",
+          "imu"
+        ],
+        "sensor_type": "Fully coherent push-broom line-imaging spectrograph with CMOS detector",
+        "spectral_range_nm": "400 to 1000",
+        "spatial_pixels": 1364,
+        "spectral_bin_nm": 2,
+        "spectral_resolution": "Approximately 8 nm at 4x spectral binning",
+        "profile_rate": "Over 400 Hz (profile-dependent)",
+        "bit_depth": 12,
+        "field_of_view_deg": 28.6,
+        "power_consumption_w": "less than 19",
+        "supply_voltage_v": 12,
+        "mobility": [
+          "drone-mount"
+        ],
+        "unit_weight_kg": 0.68,
+        "payload_customization": "payload"
+      },
+      "constraints": null,
+      "wiki": {
+        "section": "sensors",
+        "slug": "hyperspectral-camera",
+        "page_kind": "standalone",
+        "compatible_equipment_ids": [
+          "0bf75c2e-8349-41bc-af3c-dd3e1bbfcf6c"
+        ]
       }
     },
     {
@@ -1462,7 +1760,8 @@
         "compute_software_deps": [
           "Emesent Commander",
           "Emesent Aura"
-        ]
+        ],
+        "payload_customization": "payload"
       },
       "constraints": {
         "notes": [
@@ -1713,7 +2012,8 @@
         "outdoor",
         "autonomous",
         "Spot",
-        "legged"
+        "legged",
+        "LiDAR"
       ],
       "capabilities": {
         "dimensions_standing_mm": "L 1100 x W 500 x H 610",
@@ -1730,7 +2030,8 @@
         "sensing_modality": [
           "rgb",
           "stereo_vision",
-          "infrared"
+          "infrared",
+          "lidar"
         ],
         "stereo_camera_pair_count": 5,
         "optical_fov_deg": 360,
@@ -1745,7 +2046,64 @@
         "compute_software_deps": [
           "Spot tablet controller app",
           "Spot API"
-        ]
+        ],
+        "installed_payloads": [
+          {
+            "name": "Body perception cameras",
+            "details": "five stereo camera systems (front-left, front-right, left, right, rear) for obstacle avoidance, fiducial detection, and navigation",
+            "specs": [
+              "Greyscale fisheye imaging, stereo depth, and Class 1 infrared pattern projection",
+              "360° horizontal optical coverage; depth field of view approximately 90° per camera",
+              "Depth range approximately 2 m (Spot Instructions for Use v2.2.0)",
+              "Requires more than 2 lux of ambient light"
+            ],
+            "url": "https://dev.bostondynamics.com/docs/concepts/about_spot"
+          },
+          {
+            "name": "Spot EAP 2 LiDAR: Velodyne VLP-16",
+            "details": "part of the Spot EAP 2 (Enhanced Autonomy Payload) for LiDAR-assisted localization and Autowalk navigation in large or visually sparse spaces",
+            "specs": [
+              "16 channels; 360° horizontal x 30° vertical field of view",
+              "Up to 100 m range; ±3 cm accuracy",
+              "Up to approximately 600,000 points/s; 5 to 20 Hz rotation"
+            ],
+            "url": "https://ouster.com/products/hardware/vlp-16"
+          },
+          {
+            "name": "Spot EAP 2 computer: Spot CORE I/O",
+            "details": "onboard computer for autonomy, data processing, and custom applications",
+            "specs": [
+              "NVIDIA Jetson Xavier NX: 6-core ARM CPU, 384-core Volta GPU with 48 Tensor cores, 16 GB memory",
+              "512 GB SSD",
+              "Gigabit Ethernet (2-port switch), 2x USB 3.1, USB-C",
+              "Regulated payload power: 24 V / 50 W, 12 V / 50 W, 5 V / 30 W",
+              "IP54"
+            ],
+            "url": "https://bostondynamics.com/products/payload/spot-eap-2/"
+          },
+          {
+            "name": "Payload interface",
+            "details": "two mirrored payload ports on the back and M5 T-slot mounting rails",
+            "specs": [
+              "Up to 150 W per port, with Ethernet data",
+              "14 kg total mounted-payload limit for all attachments together"
+            ]
+          }
+        ],
+        "optional_payloads": [
+          {
+            "name": "Spot GXP (General Expansion Payload), two in the lab",
+            "details": "mounts on a payload port and breaks out regulated power and Ethernet for custom sensors and computers",
+            "specs": [
+              "Regulated 5 V, 12 V and 24 V outputs (12 V / 24 V up to 150 W; 5 V up to 10 W)",
+              "RJ45 Ethernet and HD15 power connector",
+              "5 V TTL PPS time-sync output",
+              "430 g"
+            ],
+            "url": "https://bostondynamics.com/products/payload/spot-gxp/"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -1862,7 +2220,62 @@
         "compute_software_deps": [
           "Spot tablet controller app",
           "Spot API"
-        ]
+        ],
+        "installed_payloads": [
+          {
+            "name": "Body perception cameras",
+            "details": "five stereo camera systems (front-left, front-right, left, right, rear) for obstacle avoidance, fiducial detection, and navigation",
+            "specs": [
+              "Greyscale fisheye imaging, stereo depth, and Class 1 infrared pattern projection",
+              "360° horizontal optical coverage; depth field of view approximately 90° per camera",
+              "Depth range approximately 2 m (Spot Instructions for Use v2.2.0)",
+              "Requires more than 2 lux of ambient light"
+            ],
+            "url": "https://dev.bostondynamics.com/docs/concepts/about_spot"
+          },
+          {
+            "name": "Spot Arm gripper sensors",
+            "details": "camera and depth sensing in the gripper for remote inspection, Arm Pointing, and grasping",
+            "specs": [
+              "4K RGB camera, 60.2° x 46.4° field of view (modes from 640 x 480 to 4208 x 3120)",
+              "Time-of-flight depth camera, 55.9° x 44° field of view",
+              "IMU and flashlight",
+              "Arm: 6 DOF, 984 mm reach, up to 11 kg lift (5 kg continuous at 0.5 m)"
+            ],
+            "url": "https://dev.bostondynamics.com/docs/concepts/arm/arm_specification"
+          },
+          {
+            "name": "Gripper accessory port",
+            "details": "connector at the end effector for gripper-mounted payloads",
+            "specs": [
+              "Gigabit Ethernet",
+              "50 W power",
+              "Camera synchronization (PPS)"
+            ]
+          },
+          {
+            "name": "Payload interface",
+            "details": "two mirrored payload ports on the back and M5 T-slot mounting rails",
+            "specs": [
+              "Up to 150 W per port, with Ethernet data",
+              "14 kg total mounted-payload limit for all attachments together"
+            ]
+          }
+        ],
+        "optional_payloads": [
+          {
+            "name": "Spot GXP (General Expansion Payload), two in the lab",
+            "details": "mounts on a payload port and breaks out regulated power and Ethernet for custom sensors and computers",
+            "specs": [
+              "Regulated 5 V, 12 V and 24 V outputs (12 V / 24 V up to 150 W; 5 V up to 10 W)",
+              "RJ45 Ethernet and HD15 power connector",
+              "5 V TTL PPS time-sync output",
+              "430 g"
+            ],
+            "url": "https://bostondynamics.com/products/payload/spot-gxp/"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -1962,7 +2375,18 @@
           "KUKA Sunrise.OS",
           "KUKA Sunrise.Workbench",
           "WorkVisual 4.0"
-        ]
+        ],
+        "installed_payloads": [
+          {
+            "name": "Joint torque sensors in all seven axes",
+            "details": "collision detection, hand guiding, and compliant control",
+            "specs": [
+              "Axis-specific torque accuracy ±2% of maximum torque"
+            ],
+            "url": "https://www.kuka.com/en-de/products/robot-systems/industrial-robots/lbr-iiwa"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -2170,7 +2594,8 @@
         "compute_software_deps": [
           "Workswell CorePlayer",
           "Thermolab"
-        ]
+        ],
+        "payload_customization": "payload"
       },
       "constraints": {
         "notes": [
@@ -2218,7 +2643,7 @@
       "location": "C3.B2.029.E (KINESIS CTP)",
       "qty": 1,
       "active": true,
-      "short_description": "The VideoRay Mission Specialist Defender is a professional-grade tethered ROV designed for open-water inspection and intervention missions — suitable for harbours, docks, rivers, reservoirs, and offshore environments. Rated to 400 m depth with a 500 m tether and 26.7 kgf thrust (6-DOF). Carries cameras, sonar, and optional accessories (DVL, USBL, manipulator). Preferred platform for any mission in exposed or open bodies of water.",
+      "short_description": "The VideoRay Mission Specialist Defender is a professional-grade tethered ROV designed for open-water inspection and intervention missions — suitable for harbours, docks, rivers, reservoirs, and offshore environments. Rated to 400 m depth with a 300 m tether and 26.7 kgf thrust (6-DOF). Carries cameras, sonar, and optional accessories (DVL, USBL, manipulator). Preferred platform for any mission in exposed or open bodies of water.",
       "availability_notes": "Trained personnel required with role separation: Pilot, Tether Handler, Accessory Operator/Observer. Two-person rule during launch and recovery. PFDs must be worn when working over open water. The official user manual must be consulted before use.",
       "risk_assessment_required": true,
       "primary_contact": "Samuel A. Prieto",
@@ -2250,7 +2675,7 @@
         "lifting_capacity_kg": 9.5,
         "thrust_kgf": 26.7,
         "max_depth_m": 400,
-        "tether_length_m": 500,
+        "tether_length_m": 300,
         "indoor_outdoor": "both",
         "sensing_modality": [
           "rgb",
@@ -2271,7 +2696,71 @@
         "compute_software_deps": [
           "Greensea IQ control software",
           "Ubuntu"
-        ]
+        ],
+        "installed_payloads": [
+          {
+            "name": "Forward HD camera",
+            "details": "tilting main camera",
+            "specs": [
+              "1920 x 1080 video at 25 fps; 13 MP stills",
+              "16x zoom; autofocus; 85° internal tilt; 80° horizontal field of view"
+            ],
+            "url": "https://download.videoray.com/documentation/mss/html_defender/specs_camera_hd.html"
+          },
+          {
+            "name": "Dual LED lights",
+            "specs": [
+              "Two independent LED arrays, up to 7,600 lm each",
+              "60° spot or 110° flood; 3000 K"
+            ],
+            "url": "https://videoray.com/wp-content/uploads/2025_SpecSheet_Defender-2.0.1.pdf"
+          },
+          {
+            "name": "Navigation package: Nortek DVL (Doppler velocity log), ROV GPS and autopilot",
+            "details": "station keeping, dynamic positioning, and automatic heading, depth and altitude control",
+            "specs": [
+              "DVL: 1 MHz, 300 m depth rating, bottom tracking from 0.1 to 75 m altitude (Nortek DVL1000-300m specifications)",
+              "Single-ping precision 0.8 cm/s at 1.5 m/s; up to 8 Hz"
+            ],
+            "url": "https://www.nortekgroup.com/products/dvl-1000-300m"
+          },
+          {
+            "name": "Submersible four-port Ethernet hub",
+            "details": "expansion for additional subsea sensors"
+          }
+        ],
+        "optional_payloads": [
+          {
+            "name": "Two Reach Robotics Alpha 5 manipulators",
+            "details": "five-function arms in right- and left-side configuration, each with an RM-5201 master arm controller",
+            "specs": [
+              "400 mm reach; 2 kg lift; 300 m depth rating"
+            ]
+          },
+          {
+            "name": "Downward-facing camera: Atlantas Marine Storm IP",
+            "details": "secondary camera with its own light, mountable under the vehicle",
+            "specs": [
+              "2560 x 1440, 1080p or 720p at 25/30 fps (H.264 over IP)",
+              "77° diagonal field of view in water; 0.2 lux"
+            ],
+            "url": "https://www.atlantasmarine.com/product/storm-ip/"
+          },
+          {
+            "name": "Green laser scaler",
+            "details": "two parallel lasers at a fixed spacing that project two dots into the camera view as a scale reference for measuring objects and defects",
+            "specs": [
+              "3 in (about 76 mm) between the beams",
+              "Powered from the vehicle's 12 V supply"
+            ],
+            "url": "https://kb.videoray.com/wp-content/uploads/2023/02/WI-72920-LASER_SCALAR.pdf"
+          },
+          {
+            "name": "Mission Specialist EOD accessory skid",
+            "details": "mounts tools and additional equipment under the vehicle"
+          }
+        ],
+        "payload_customization": "platform"
       },
       "constraints": {
         "notes": [
@@ -2379,6 +2868,27 @@
         ],
         "compute_software_deps": [
           "NAVIA"
+        ],
+        "installed_payloads": [
+          {
+            "name": "Camera and lighting on each ROV body",
+            "specs": [
+              "FHD video at 24 fps; FHD, 4K or RAW stills",
+              "110° horizontal field of view; ±70° tilt; 2.5 to 3x optical zoom",
+              "Adjustable LED lighting up to 4,800 lm"
+            ],
+            "url": "https://files.hydromea.com/exray/EXRAY_Technical_Specifications.pdf"
+          }
+        ],
+        "optional_payloads": [
+          {
+            "name": "Docking Station payload",
+            "details": "powered and cabled; makes the tethered body the primary relay"
+          },
+          {
+            "name": "Docking Rail payload",
+            "details": "passive; lets the second body operate as the tetherless FLYOUT over the LUMA optical link"
+          }
         ]
       },
       "constraints": {

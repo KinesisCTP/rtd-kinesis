@@ -85,7 +85,47 @@ Specifications
    * - **Sensing modalities**
      - RGB, Thermal, LiDAR
    * - **System composition**
-     - Visual inspection payload (built-in 4K camera, thermal camera, and lighting), Surveying LiDAR payload (Ouster OS0 128-beam), UT payload in light configuration (Cygnus Instruments dual-element probe), High-capacity batteries, Remote controller with tablet
+     - Aircraft with collision-tolerant carbon protective cage, Standard and high-capacity batteries, Remote controller with tablet
+
+Payloads & onboard sensors
+--------------------------
+
+**Installed as standard**
+
+- **Visual inspection camera**: 4K camera on a 180° tiltable pod (`manufacturer page <https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media>`__)
+
+  - 12.3 MP 1/2.3-inch CMOS; 4K video at 30 fps; 12 MP photos
+  - 2.71 mm focal length; ground sampling distance down to 0.18 mm/pixel
+
+- **Radiometric thermal camera: FLIR Lepton 3.5** (`manufacturer page <https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media>`__)
+
+  - 160 x 120 pixels, 9 fps
+  - Thermal sensitivity 50 mK or better; accuracy ±5 °C or ±5%
+
+- **Inspection lighting** (`manufacturer page <https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media>`__)
+
+  - 16,000 lm; normal, dust-proof and oblique lighting modes
+
+- **Surveying LiDAR payload: Ouster OS0-128 Rev 7**: real-time SLAM stabilization and survey-grade point clouds (LAZ, LAS or E57 via FARO Connect); also usable for handheld scanning (`manufacturer page <https://knowledge.flyability.com/aircraft/elios-3/elios-3-payload/surveying-payload/surveying-payload-technical-specifications>`__)
+
+  - 128 channels; 360° horizontal x 90.8° vertical field of view
+  - Up to 100 m range on the Elios 3; ±6 mm (1σ) point accuracy
+  - 1,310,720 points/s
+  - Flight time with the payload about 9 min
+
+- **Navigation cameras and IMU**: visual-inertial odometry (VIO) cameras that, with the LiDAR SLAM, stabilize flight in GPS-denied spaces (`manufacturer page <https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media>`__)
+
+
+
+**Optional and interchangeable payloads**
+
+- **UT (ultrasonic thickness) payload, light configuration**: contact thickness measurement with a Cygnus Instruments dual-element probe (`manufacturer page <https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2FoO29e3k4HlbSpogsUG9t%2FElios%203%20UT%20Payload%20Technical%20Specifications%20v1.2.pdf?alt=media>`__)
+
+  - Single-echo, echo-to-echo and multiple-echo (deep coat) modes; ±0.1 mm or 0.1% of thickness
+  - Live A-scans and location-tagged readings
+  - Probes: 7.5, 5 and 2 MHz twin crystal; 2.25 MHz single crystal
+  - About 7 min flight time with the UT payload mounted
+
 
 Typical workflows
 -----------------

@@ -16,6 +16,7 @@ imaging, and other specialized sensors for research and operations. The motion c
    3d-scanner-goscan-3d-creaform
    acoustic-imager-sv600-fluke
    forward-looking-sonar-oculus-m1200d-blueprint-subsea
+   hyperspectral-camera
    lidar-mapping-payload-hovermap-st-emesent
    motion-capture-system-vantage-v16-vicon
    thermalvisual-camera-wiris-prosc-workswell
