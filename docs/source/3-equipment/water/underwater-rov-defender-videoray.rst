@@ -130,6 +130,74 @@ Payloads & onboard sensors
 
    Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
 
+Standards & ratings
+-------------------
+
+.. list-table::
+   :class: equipment-standards-table
+   :widths: 18 22 22 22 16
+   :header-rows: 1
+
+   * - Area
+     - Standard
+     - Applies to
+     - Rating or result
+     - Basis
+   * - Environment
+     - Depth rating
+     - Defender ROV
+     - 300 m standard (1,000 m option); our configuration is limited to 300 m by the sonar, DVL, Alpha 5 arms and 300 m tether (`VideoRay Defender datasheet <https://videoray.com/wp-content/uploads/2025_SpecSheet_Defender-2.0.1.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - Depth and temperature rating
+     - Oculus M1200d sonar
+     - 300 m; -5 to +35 °C operating (`Blueprint Subsea Oculus M-Series datasheet <https://download.videoray.com/documentation/mss/pdf/blueprint_subsea/oculus/Oculus_M-Series_Datasheet_EN.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - Depth and temperature rating; IEC 60068-2-64 vibration
+     - Nortek DVL (DVL1000, 300 m version)
+     - 300 m; -4 to +40 °C operating (`Nortek DVL1000-300m datasheet <https://www.nortekgroup.com/products/dvl-1000-300m>`__)
+     - Manufacturer rating
+   * - Environment
+     - Depth and temperature rating
+     - Reach Robotics Alpha 5 arms (optional)
+     - 300 m sea water; 5 to 35 °C operating (`Reach Robotics Alpha 5 techsheet <https://reachrobotics.com/assets/techsheets/Techsheet-RA-5XXX-Alpha-5-MV007-1.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - Workhorse Splashproof Controller (topside)
+     - IP65; for all-weather use on deck, not for immersion (VideoRay Defender user manual)
+     - Manufacturer rating
+   * - Hazardous areas
+     - ATEX / IECEx
+     - ROV, topside controller and tether system
+     - No explosion-protection rating published; not for use in classified hazardous zones (VideoRay Defender manual and datasheet)
+     - None published
+   * - Laser safety
+     - IEC 60825-1
+     - Green laser scaler (optional)
+     - Laser class not published; the manufacturer warns that the beams can damage eyes (`VideoRay laser scaler instructions <https://kb.videoray.com/wp-content/uploads/2023/02/WI-72920-LASER_SCALAR.pdf>`__)
+     - None published
+   * - Electrical, EMC and radio
+     - High-voltage tether protection
+     - 400 V DC tether power system
+     - Ground-fault circuit interrupter and line insulation monitor on the 400 V conductors; tethers rated 600 V DC (`VideoRay system voltage advisory <https://download.videoray.com/documentation/mss/html_pro_5/system_voltage.html>`__)
+     - Manufacturer declaration
+   * - Electrical, EMC and radio
+     - CE / FCC
+     - Defender system
+     - No declaration of conformity published by VideoRay (VideoRay Defender manual and datasheet)
+     - None published
+   * - Electrical, EMC and radio
+     - IEC 61000-6-2 / IEC 61000-6-3
+     - Nortek DVL
+     - EMC immunity and emissions (`Nortek DVL1000-300m datasheet <https://www.nortekgroup.com/products/dvl-1000-300m>`__)
+     - Manufacturer declaration
+
+.. note::
+
+   Ratings, certifications and declarations come from the manufacturers' published documents and apply to the equipment as supplied. Custom payloads, mounts or other modifications made at KINESIS may fall outside them. They do not replace a site-specific risk assessment or permit. Contact the KINESIS team before planning a deployment at an industrial site.
+
 Typical workflows
 -----------------
 

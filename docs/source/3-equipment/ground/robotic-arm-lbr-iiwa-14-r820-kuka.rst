@@ -89,6 +89,74 @@ Payloads & onboard sensors
 
    Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
 
+Standards & ratings
+-------------------
+
+.. list-table::
+   :class: equipment-standards-table
+   :widths: 18 22 22 22 16
+   :header-rows: 1
+
+   * - Area
+     - Standard
+     - Applies to
+     - Rating or result
+     - Basis
+   * - Environment
+     - IEC 60529
+     - Manipulator, including the in-line wrist
+     - IP54 (`KUKA LBR iiwa product page <https://www.kuka.com/en-ch/products/robotics-systems/industrial-robots/lbr-iiwa>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - KUKA Sunrise Cabinet controller
+     - IP20; for use indoors inside a protected area (KUKA Sunrise Cabinet assembly instructions)
+     - Manufacturer rating
+   * - Environment
+     - Intended use
+     - Manipulator and controller
+     - Indoor use only; outdoor and underground operation are excluded by the manufacturer (KUKA LBR iiwa operating instructions)
+     - Not rated
+   * - Hazardous areas
+     - ATEX / IECEx
+     - Manipulator and controller
+     - Not rated for explosive atmospheres; the manufacturer lists such use as misuse (KUKA LBR iiwa operating instructions)
+     - Not rated
+   * - Functional safety
+     - ISO 13849-1
+     - Robot safety functions (emergency stop, safe stops, velocity, workspace, torque and collision monitoring)
+     - Performance Level d, Category 3, with safety components proof-tested at least every 12 months (KUKA LBR iiwa operating instructions)
+     - Manufacturer declaration
+   * - Functional safety
+     - IEC 62061
+     - Robot safety functions
+     - SIL 2 (KUKA LBR iiwa operating instructions)
+     - Manufacturer declaration
+   * - Machinery safety
+     - Machinery Directive 2006/42/EC
+     - Manipulator with controller (partly completed machinery)
+     - Declaration of incorporation; the integrated cell needs its own conformity assessment and CE marking (KUKA LBR iiwa operating instructions)
+     - Manufacturer declaration
+   * - Machinery safety
+     - ISO 10218-1
+     - Industrial robot
+     - Applied standard (equivalent to ANSI/RIA R15.06-2012 Part 1); collaborative applications must be validated by the integrator (KUKA LBR iiwa operating instructions)
+     - Manufacturer declaration
+   * - Electrical, EMC and radio
+     - IEC 60204-1
+     - Robot electrical equipment
+     - Applied standard (KUKA LBR iiwa operating instructions)
+     - Manufacturer declaration
+   * - Electrical, EMC and radio
+     - IEC 61000-6-2 / IEC 61000-6-4 (EMC and Low Voltage Directives, CE)
+     - KUKA Sunrise Cabinet controller
+     - Immunity and emissions for industrial environments; CE marked (KUKA LBR iiwa operating instructions)
+     - Manufacturer declaration
+
+.. note::
+
+   Ratings, certifications and declarations come from the manufacturers' published documents and apply to the equipment as supplied. Custom payloads, mounts or other modifications made at KINESIS may fall outside them. They do not replace a site-specific risk assessment or permit. Contact the KINESIS team before planning a deployment at an industrial site.
+
 Typical workflows
 -----------------
 

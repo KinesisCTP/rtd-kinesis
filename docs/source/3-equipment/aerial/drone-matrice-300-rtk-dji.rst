@@ -148,6 +148,89 @@ Payloads & onboard sensors
 
    Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
 
+Standards & ratings
+-------------------
+
+.. list-table::
+   :class: equipment-standards-table
+   :widths: 18 22 22 22 16
+   :header-rows: 1
+
+   * - Area
+     - Standard
+     - Applies to
+     - Rating or result
+     - Basis
+   * - Environment
+     - IEC 60529
+     - M300 RTK aircraft with TB60 batteries
+     - IP45 (under laboratory conditions; may reduce over time) (`DJI M300 RTK user manual <https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - Aircraft with upward or dual gimbal connector
+     - IP44, only with a waterproof payload (`DJI M300 RTK user manual <https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - Operating limits
+     - M300 RTK aircraft
+     - -20 to 50 °C; wind up to 12 m/s; service ceiling 5,000 m (7,000 m with high-altitude propellers) (`DJI M300 RTK user manual <https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - Zenmuse H20T payload
+     - IP44; -20 to 50 °C (`DJI H20 series specifications <https://enterprise.dji.com/zenmuse-h20-series/specs>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - CSM Radar
+     - IP45; -20 to 50 °C (`DJI M300 RTK user manual <https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - D-RTK 2 base station
+     - IP65; -20 to 55 °C (`DJI D-RTK 2 user guide <https://dl.djicdn.com/downloads/d-rtk-2/20230621/D-RTK_2_Mobile_Station_User_Guide_v2.6_multi_.pdf>`__)
+     - Manufacturer rating
+   * - Hazardous areas
+     - ATEX / IECEx
+     - Aircraft, payloads and base station
+     - No explosion-protection rating published; not for use in classified hazardous zones (DJI M300 RTK user manual and safety guidelines)
+     - None published
+   * - Laser safety
+     - IEC 60825-1:2014
+     - Zenmuse H20T laser rangefinder (905 nm)
+     - Class 1M (can be hazardous when viewed through optical instruments) (`DJI H20 series specifications <https://enterprise.dji.com/zenmuse-h20-series/specs>`__)
+     - Manufacturer declaration
+   * - Electrical, EMC and radio
+     - EU Radio Equipment Directive 2014/53/EU
+     - M300 RTK aircraft and D-RTK 2
+     - EU declaration of conformity (`DJI M300 RTK safety guidelines <https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_Disclaimer_and_Safety_Guidelines_v1.4.pdf>`__)
+     - Manufacturer declaration
+   * - Electrical, EMC and radio
+     - FCC Part 15 / ISED
+     - M300 RTK aircraft
+     - Compliant with FCC Part 15 and ISED licence-exempt rules (`DJI M300 RTK safety guidelines <https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_Disclaimer_and_Safety_Guidelines_v1.4.pdf>`__)
+     - Manufacturer declaration
+   * - Aviation
+     - US Remote ID (14 CFR Part 89, ASTM F3411)
+     - M300 RTK aircraft, firmware v05.01.01.00 or later
+     - Standard Remote ID built in (`DJI Enterprise Remote ID notice <https://enterprise-insights.dji.com/blog/remote-id-dji-enterprise-drones>`__)
+     - Manufacturer declaration
+   * - Aviation
+     - EU class identification (Regulation 2019/945)
+     - M300 RTK aircraft
+     - No EU class mark (C0 to C6) exists for this model (`EASA list of class-marked drones <https://www.easa.europa.eu/en/domains/drones-air-mobility/drones-evtol-designs/drones-eu-operations>`__)
+     - None published
+   * - Battery transport
+     - UN 38.3
+     - TB60 flight batteries (274 Wh each)
+     - No UN 38.3 test summary published by DJI; batteries above 160 Wh fall under dangerous-goods shipping rules (`DJI TB60 battery safety guidelines <https://dl.djicdn.com/downloads/matrice-300/20230728/M300_RTK_Intelligent_Flight_Battery_Safety_Guidelines_V1.4_Multi.pdf>`__)
+     - None published
+
+.. note::
+
+   Ratings, certifications and declarations come from the manufacturers' published documents and apply to the equipment as supplied. Custom payloads, mounts or other modifications made at KINESIS may fall outside them. They do not replace a site-specific risk assessment or permit. Contact the KINESIS team before planning a deployment at an industrial site.
+
 Typical workflows
 -----------------
 

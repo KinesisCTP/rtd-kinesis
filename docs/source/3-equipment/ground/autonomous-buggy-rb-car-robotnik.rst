@@ -73,8 +73,8 @@ Specifications
      - 240 Ah
    * - **Battery voltage**
      - 48 V
-   * - **Ingress protection**
-     - IP54
+   * - **Operating temperature**
+     - 0 to 40 °C
    * - **Operating environment**
      - Outdoor
 
@@ -101,6 +101,74 @@ Payloads & onboard sensors
 .. note::
 
    Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
+
+Standards & ratings
+-------------------
+
+.. list-table::
+   :class: equipment-standards-table
+   :widths: 18 22 22 22 16
+   :header-rows: 1
+
+   * - Area
+     - Standard
+     - Applies to
+     - Rating or result
+     - Basis
+   * - Environment
+     - Operating temperature
+     - RB-CAR vehicle
+     - 0 to 40 °C (`Robotnik RB-CAR datasheet <https://robotnik.eu/wp-content/uploads/2023/01/Robotnik-RB-CAR-Datasheet-221226-EN.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529 (IP code)
+     - RB-CAR vehicle
+     - No ingress rating published; the manufacturer warns against water and oil contact (Robotnik RB-CAR user manual)
+     - None published
+   * - Environment
+     - IEC 60529
+     - SICK LMS511 front LiDAR
+     - IP65 and IP67; -30 to +50 °C (`SICK datasheet <https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf>`__)
+     - Manufacturer rating
+   * - Hazardous areas
+     - ATEX / IECEx
+     - RB-CAR vehicle
+     - Not for use where flammable or corrosive gas is present (Robotnik RB-CAR user manual)
+     - Not rated
+   * - Functional safety
+     - ISO 13849-1 / IEC 62061
+     - Vehicle emergency-stop and laser-stop functions
+     - No Performance Level or SIL published; the e-stop disables traction and steering and engages the brake, but does not replace the seated driver (Robotnik RB-CAR user manual)
+     - None published
+   * - Functional safety
+     - IEC 61508 / ISO 13849-1
+     - SICK Flexi Soft safety controller (controller hardware only)
+     - SIL 3, PL e, Category 4 (EC type-examination) (`SICK datasheet <https://www.sick.com/media/pdf/7/77/477/dataSheet_FX3-CPU000000_1043783_en.pdf>`__)
+     - Third-party certified or tested
+   * - Functional safety
+     - Machine-safety legislation
+     - SICK LMS511 front LiDAR
+     - Not a safety component; obstacle detection only (`SICK datasheet <https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf>`__)
+     - Not rated
+   * - Machinery safety
+     - Machinery Directive / ISO 3691-4 / road homologation
+     - RB-CAR vehicle
+     - Research prototype built on a commercial all-terrain electric vehicle; no vehicle-level conformity or road approval is published, and the manufacturer requires an operator in the driver's seat (Robotnik RB-CAR user manual)
+     - None published
+   * - Laser safety
+     - IEC 60825-1:2014
+     - SICK LMS511 front LiDAR (905 nm)
+     - Class 1 (eye-safe) (`SICK datasheet <https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf>`__)
+     - Manufacturer declaration
+   * - Electrical, EMC and radio
+     - IEC 61000-6-2 / IEC 61000-6-3 (CE, cTUVus)
+     - SICK LMS511 front LiDAR
+     - EMC for industrial environments; EU declaration of conformity and cTUVus listing (`SICK datasheet <https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf>`__)
+     - Manufacturer declaration
+
+.. note::
+
+   Ratings, certifications and declarations come from the manufacturers' published documents and apply to the equipment as supplied. Custom payloads, mounts or other modifications made at KINESIS may fall outside them. They do not replace a site-specific risk assessment or permit. Contact the KINESIS team before planning a deployment at an industrial site.
 
 Typical workflows
 -----------------

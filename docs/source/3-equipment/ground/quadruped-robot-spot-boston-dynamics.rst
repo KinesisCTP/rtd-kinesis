@@ -131,6 +131,34 @@ Payloads & onboard sensors
 
    Payloads are not tied to a single platform. Depending on project needs, most KINESIS sensors and payloads can be adapted to this platform with custom mounting, power, and data integration. Contact the KINESIS team to scope an integration.
 
+Standards & ratings
+-------------------
+
+.. list-table::
+   :class: equipment-standards-table
+   :widths: 18 22 22 22 16
+   :header-rows: 1
+
+   * - Area
+     - Standard
+     - Applies to
+     - Rating or result
+     - Basis
+   * - Environment
+     - IEC 60529
+     - Spot robot
+     - IP54 (`Boston Dynamics Spot specifications <https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - Operating limits
+     - Spot robot (our 2020-2021 serial numbers)
+     - -20 to 45 °C; up to 99% relative humidity, non-condensing (newer serial numbers are rated to 55 °C) (`Boston Dynamics Spot specifications (2019 edition) <https://bostondynamics.com/wp-content/uploads/2020/05/spot-spec-sheet.pdf>`__)
+     - Manufacturer rating
+
+.. note::
+
+   Ratings, certifications and declarations come from the manufacturers' published documents and apply to the equipment as supplied. Custom payloads, mounts or other modifications made at KINESIS may fall outside them. They do not replace a site-specific risk assessment or permit. Contact the KINESIS team before planning a deployment at an industrial site.
+
 Typical workflows
 -----------------
 

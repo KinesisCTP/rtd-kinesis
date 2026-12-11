@@ -448,7 +448,7 @@
         "towing_capacity_kg": 680,
         "battery_capacity_ah": 240,
         "battery_voltage_v": 48,
-        "ingress_protection": "IP54",
+        "operating_temperature_c": "0 to 40",
         "indoor_outdoor": "outdoor",
         "typical_workflows": [
           "pre-drive checks and safety system reset (local/remote E-stop and handbrake interlock)",
@@ -486,7 +486,95 @@
             "name": "Inertial measurement unit (IMU)"
           }
         ],
-        "payload_customization": "platform"
+        "payload_customization": "platform",
+        "standards_ratings": [
+          {
+            "category": "environment",
+            "standard": "Operating temperature",
+            "scope": "RB-CAR vehicle",
+            "value": "0 to 40 °C",
+            "status": "rated",
+            "source": "Robotnik RB-CAR datasheet",
+            "url": "https://robotnik.eu/wp-content/uploads/2023/01/Robotnik-RB-CAR-Datasheet-221226-EN.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529 (IP code)",
+            "scope": "RB-CAR vehicle",
+            "value": "No ingress rating published; the manufacturer warns against water and oil contact",
+            "status": "none_published",
+            "source": "Robotnik RB-CAR user manual"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "SICK LMS511 front LiDAR",
+            "value": "IP65 and IP67; -30 to +50 °C",
+            "status": "rated",
+            "source": "SICK datasheet",
+            "url": "https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf"
+          },
+          {
+            "category": "hazardous_area",
+            "standard": "ATEX / IECEx",
+            "scope": "RB-CAR vehicle",
+            "value": "Not for use where flammable or corrosive gas is present",
+            "status": "not_rated",
+            "source": "Robotnik RB-CAR user manual"
+          },
+          {
+            "category": "machinery",
+            "standard": "Machinery Directive / ISO 3691-4 / road homologation",
+            "scope": "RB-CAR vehicle",
+            "value": "Research prototype built on a commercial all-terrain electric vehicle; no vehicle-level conformity or road approval is published, and the manufacturer requires an operator in the driver's seat",
+            "status": "none_published",
+            "source": "Robotnik RB-CAR user manual"
+          },
+          {
+            "category": "functional_safety",
+            "standard": "ISO 13849-1 / IEC 62061",
+            "scope": "Vehicle emergency-stop and laser-stop functions",
+            "value": "No Performance Level or SIL published; the e-stop disables traction and steering and engages the brake, but does not replace the seated driver",
+            "status": "none_published",
+            "source": "Robotnik RB-CAR user manual"
+          },
+          {
+            "category": "functional_safety",
+            "standard": "IEC 61508 / ISO 13849-1",
+            "scope": "SICK Flexi Soft safety controller (controller hardware only)",
+            "value": "SIL 3, PL e, Category 4 (EC type-examination)",
+            "status": "certified",
+            "source": "SICK datasheet",
+            "url": "https://www.sick.com/media/pdf/7/77/477/dataSheet_FX3-CPU000000_1043783_en.pdf"
+          },
+          {
+            "category": "functional_safety",
+            "standard": "Machine-safety legislation",
+            "scope": "SICK LMS511 front LiDAR",
+            "value": "Not a safety component; obstacle detection only",
+            "status": "not_rated",
+            "source": "SICK datasheet",
+            "url": "https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1:2014",
+            "scope": "SICK LMS511 front LiDAR (905 nm)",
+            "value": "Class 1 (eye-safe)",
+            "status": "declared",
+            "source": "SICK datasheet",
+            "url": "https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "IEC 61000-6-2 / IEC 61000-6-3 (CE, cTUVus)",
+            "scope": "SICK LMS511 front LiDAR",
+            "value": "EMC for industrial environments; EU declaration of conformity and cTUVus listing",
+            "status": "declared",
+            "source": "SICK datasheet",
+            "url": "https://www.sick.com/media/pdf/1/41/941/dataSheet_LMS511-10100-PRO_1046135_en.pdf"
+          }
+        ]
       },
       "constraints": {
         "notes": [
@@ -764,6 +852,143 @@
             ],
             "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2FoO29e3k4HlbSpogsUG9t%2FElios%203%20UT%20Payload%20Technical%20Specifications%20v1.2.pdf?alt=media"
           }
+        ],
+        "standards_ratings": [
+          {
+            "category": "environment",
+            "standard": "IEC 60529 (equivalence)",
+            "scope": "Elios 3 aircraft",
+            "value": "Splash and dust resistant, equivalent to at least IP44; not waterproof",
+            "status": "rated",
+            "source": "Elios 3 original instructions",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2FxKvBvWaFqe0JpBh3VWg9%2FElios%203%20Original%20Instructions%20v1.0.pdf?alt=media"
+          },
+          {
+            "category": "environment",
+            "standard": "Operating limits",
+            "scope": "Elios 3 aircraft",
+            "value": "0 to 50 °C (35 °C with the high-capacity battery); position hold guaranteed up to 5 m/s wind",
+            "status": "rated",
+            "source": "Elios 3 technical specifications",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F9gRokOPsGVhfPZz4y88R%2FElios%203%20Technical%20Specifications%20v1.1.pdf?alt=media"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Ouster OS0-128 LiDAR (Surveying payload)",
+            "value": "IP68 and IP69K; -40 to +60 °C",
+            "status": "rated",
+            "source": "Ouster OS0 datasheet",
+            "url": "https://data.ouster.io/downloads/datasheets/datasheet-rev7-v3p0-os0.pdf"
+          },
+          {
+            "category": "hazardous_area",
+            "standard": "ATEX / IECEx",
+            "scope": "Elios 3 aircraft",
+            "value": "Not ATEX or IECEx certified and not intrinsically safe; must not be used in or near explosive or flammable environments",
+            "status": "not_rated",
+            "source": "Elios 3 original instructions",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2FxKvBvWaFqe0JpBh3VWg9%2FElios%203%20Original%20Instructions%20v1.0.pdf?alt=media"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1:2014",
+            "scope": "Ouster OS0-128 LiDAR (865 nm)",
+            "value": "Class 1 (eye-safe)",
+            "status": "declared",
+            "source": "Ouster OS0 datasheet",
+            "url": "https://data.ouster.io/downloads/datasheets/datasheet-rev7-v3p0-os0.pdf"
+          },
+          {
+            "category": "laser",
+            "standard": "Laser class",
+            "scope": "UT payload targeting laser",
+            "value": "Class 2 (visible beam; do not stare into it)",
+            "status": "declared",
+            "source": "UT payload user manual",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2Fy2qhEMNLHYkShcteAuzD%2FUT%20Payload%20User%20Manual%20-%20Version%201.4%20.pdf?alt=media"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "EU Radio Equipment Directive, EMC, RoHS (EN 300 328, EN 301 489, EN 62368-1)",
+            "scope": "Elios 3 aircraft, remote controller, battery and charger",
+            "value": "EU declaration of conformity (CE marking)",
+            "status": "declared",
+            "source": "Elios 3 CE declaration",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2Fc4Fpg8FH2UBTZXIJP7X9%2FElios%203%20Drone%20-%20CE%20Declaration.pdf?alt=media"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "EU Radio Equipment and EMC Directives",
+            "scope": "Elios 3 aircraft",
+            "value": "Tested by an independent laboratory (2022)",
+            "status": "certified",
+            "source": "CE attestation of conformity",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2Futil5MvHhm39kx7v3Adb%2FElios%203%20Drone%20-%20CE%20Attestation%20of%20conformity%20(Radio%20equipment%20directive).pdf?alt=media"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "FCC Part 15 (FCC ID 2AL7M-MAGICMAPPER)",
+            "scope": "Elios 3 aircraft radio",
+            "value": "FCC equipment authorization grant (2022); ISED, Japan and Korea radio certificates also published",
+            "status": "certified",
+            "source": "FCC grant",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2Ffd292w2XUy8vzgq7JGbK%2FElios%203%20Drone%20-%20FCC%20Certificate.pdf?alt=media"
+          },
+          {
+            "category": "aviation",
+            "standard": "US Remote ID (14 CFR Part 89)",
+            "scope": "Elios 3 (Remote ID version)",
+            "value": "Remote ID compliant",
+            "status": "declared",
+            "source": "Flyability Remote ID announcement",
+            "url": "https://www.flyability.com/news/flyability-releases-a-new-version-of-the-elios-3-compliant-with-remote-id"
+          },
+          {
+            "category": "aviation",
+            "standard": "EU class identification (Regulation 2019/945)",
+            "scope": "Elios 3",
+            "value": "No EU class mark; outdoor operation in the EU falls under the Open A3 or Specific category",
+            "status": "none_published",
+            "source": "Flyability European regulations guide",
+            "url": "https://knowledge.flyability.com/policy-and-security/europe-flying-regulations"
+          },
+          {
+            "category": "battery_transport",
+            "standard": "UN 38.3",
+            "scope": "Standard battery (99 Wh)",
+            "value": "Passed (independent laboratory report, 2022)",
+            "status": "certified",
+            "source": "UN 38.3 report",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2FkfzjPPkdJ9CMTqlUPoI2%2FUN38.3%20Report%20(Elios%203%20Standard%20Battery).pdf?alt=media"
+          },
+          {
+            "category": "battery_transport",
+            "standard": "UN 38.3",
+            "scope": "High-capacity battery (187 Wh)",
+            "value": "Passed (independent laboratory report, 2025); ships as Class 9 dangerous goods, cargo only",
+            "status": "certified",
+            "source": "UN 38.3 report",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2F0UZ2uqU0j7GQJYE9rnlP%2FUN38.3%20Report%20(Elios%203%20High-Capacity%20Battery).pdf?alt=media"
+          },
+          {
+            "category": "measurement",
+            "standard": "ISO 16809 (ultrasonic thickness measurement)",
+            "scope": "UT payload",
+            "value": "Supports measurement under ISO 16809; operators need ISO 9712 UT Level 1 or higher",
+            "status": "declared",
+            "source": "Flyability UT payload announcement",
+            "url": "https://www.flyability.com/news/elios-3-ultrasonic-thickness-payload-ndt"
+          },
+          {
+            "category": "measurement",
+            "standard": "Annual calibration",
+            "scope": "UT gauge and probes",
+            "value": "Calibrated by Flyability or a Cygnus-certified centre every 12 months, with a calibration certificate",
+            "status": "declared",
+            "source": "UT payload user manual",
+            "url": "https://3798671238-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FEUlQdNranSJ0ddu4qSxa%2Fuploads%2Fy2qhEMNLHYkShcteAuzD%2FUT%20Payload%20User%20Manual%20-%20Version%201.4%20.pdf?alt=media"
+          }
         ]
       },
       "constraints": {
@@ -944,7 +1169,125 @@
             "url": "https://www.dji.com/d-rtk-2/info"
           }
         ],
-        "payload_customization": "platform"
+        "payload_customization": "platform",
+        "standards_ratings": [
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "M300 RTK aircraft with TB60 batteries",
+            "value": "IP45 (under laboratory conditions; may reduce over time)",
+            "status": "rated",
+            "source": "DJI M300 RTK user manual",
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Aircraft with upward or dual gimbal connector",
+            "value": "IP44, only with a waterproof payload",
+            "status": "rated",
+            "source": "DJI M300 RTK user manual",
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "Operating limits",
+            "scope": "M300 RTK aircraft",
+            "value": "-20 to 50 °C; wind up to 12 m/s; service ceiling 5,000 m (7,000 m with high-altitude propellers)",
+            "status": "rated",
+            "source": "DJI M300 RTK user manual",
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Zenmuse H20T payload",
+            "value": "IP44; -20 to 50 °C",
+            "status": "rated",
+            "source": "DJI H20 series specifications",
+            "url": "https://enterprise.dji.com/zenmuse-h20-series/specs"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "CSM Radar",
+            "value": "IP45; -20 to 50 °C",
+            "status": "rated",
+            "source": "DJI M300 RTK user manual",
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_User_Manual_EN_v4.0.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "D-RTK 2 base station",
+            "value": "IP65; -20 to 55 °C",
+            "status": "rated",
+            "source": "DJI D-RTK 2 user guide",
+            "url": "https://dl.djicdn.com/downloads/d-rtk-2/20230621/D-RTK_2_Mobile_Station_User_Guide_v2.6_multi_.pdf"
+          },
+          {
+            "category": "hazardous_area",
+            "standard": "ATEX / IECEx",
+            "scope": "Aircraft, payloads and base station",
+            "value": "No explosion-protection rating published; not for use in classified hazardous zones",
+            "status": "none_published",
+            "source": "DJI M300 RTK user manual and safety guidelines"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1:2014",
+            "scope": "Zenmuse H20T laser rangefinder (905 nm)",
+            "value": "Class 1M (can be hazardous when viewed through optical instruments)",
+            "status": "declared",
+            "source": "DJI H20 series specifications",
+            "url": "https://enterprise.dji.com/zenmuse-h20-series/specs"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "EU Radio Equipment Directive 2014/53/EU",
+            "scope": "M300 RTK aircraft and D-RTK 2",
+            "value": "EU declaration of conformity",
+            "status": "declared",
+            "source": "DJI M300 RTK safety guidelines",
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_Disclaimer_and_Safety_Guidelines_v1.4.pdf"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "FCC Part 15 / ISED",
+            "scope": "M300 RTK aircraft",
+            "value": "Compliant with FCC Part 15 and ISED licence-exempt rules",
+            "status": "declared",
+            "source": "DJI M300 RTK safety guidelines",
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20230518UM/M300_RTK_Disclaimer_and_Safety_Guidelines_v1.4.pdf"
+          },
+          {
+            "category": "aviation",
+            "standard": "US Remote ID (14 CFR Part 89, ASTM F3411)",
+            "scope": "M300 RTK aircraft, firmware v05.01.01.00 or later",
+            "value": "Standard Remote ID built in",
+            "status": "declared",
+            "source": "DJI Enterprise Remote ID notice",
+            "url": "https://enterprise-insights.dji.com/blog/remote-id-dji-enterprise-drones"
+          },
+          {
+            "category": "aviation",
+            "standard": "EU class identification (Regulation 2019/945)",
+            "scope": "M300 RTK aircraft",
+            "value": "No EU class mark (C0 to C6) exists for this model",
+            "status": "none_published",
+            "source": "EASA list of class-marked drones",
+            "url": "https://www.easa.europa.eu/en/domains/drones-air-mobility/drones-evtol-designs/drones-eu-operations"
+          },
+          {
+            "category": "battery_transport",
+            "standard": "UN 38.3",
+            "scope": "TB60 flight batteries (274 Wh each)",
+            "value": "No UN 38.3 test summary published by DJI; batteries above 160 Wh fall under dangerous-goods shipping rules",
+            "status": "none_published",
+            "source": "DJI TB60 battery safety guidelines",
+            "url": "https://dl.djicdn.com/downloads/matrice-300/20230728/M300_RTK_Intelligent_Flight_Battery_Safety_Guidelines_V1.4_Multi.pdf"
+          }
+        ]
       },
       "constraints": {
         "notes": [
@@ -2062,7 +2405,27 @@
             "url": "https://bostondynamics.com/products/payload/spot-gxp/"
           }
         ],
-        "payload_customization": "platform"
+        "payload_customization": "platform",
+        "standards_ratings": [
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Spot robot",
+            "value": "IP54",
+            "status": "rated",
+            "source": "Boston Dynamics Spot specifications",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "Operating limits",
+            "scope": "Spot robot (our 2020-2021 serial numbers)",
+            "value": "-20 to 45 °C; up to 99% relative humidity, non-condensing (newer serial numbers are rated to 55 °C)",
+            "status": "rated",
+            "source": "Boston Dynamics Spot specifications (2019 edition)",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/05/spot-spec-sheet.pdf"
+          }
+        ]
       },
       "constraints": {
         "notes": [
@@ -2234,7 +2597,27 @@
             "url": "https://bostondynamics.com/products/payload/spot-gxp/"
           }
         ],
-        "payload_customization": "platform"
+        "payload_customization": "platform",
+        "standards_ratings": [
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Spot robot",
+            "value": "IP54",
+            "status": "rated",
+            "source": "Boston Dynamics Spot specifications",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "Operating limits",
+            "scope": "Spot robot (our 2020-2021 serial numbers)",
+            "value": "-20 to 45 °C; up to 99% relative humidity, non-condensing (newer serial numbers are rated to 55 °C)",
+            "status": "rated",
+            "source": "Boston Dynamics Spot specifications (2019 edition)",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/05/spot-spec-sheet.pdf"
+          }
+        ]
       },
       "constraints": {
         "notes": [
@@ -2345,7 +2728,90 @@
             "url": "https://www.kuka.com/en-de/products/robot-systems/industrial-robots/lbr-iiwa"
           }
         ],
-        "payload_customization": "platform"
+        "payload_customization": "platform",
+        "standards_ratings": [
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Manipulator, including the in-line wrist",
+            "value": "IP54",
+            "status": "rated",
+            "source": "KUKA LBR iiwa product page",
+            "url": "https://www.kuka.com/en-ch/products/robotics-systems/industrial-robots/lbr-iiwa"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "KUKA Sunrise Cabinet controller",
+            "value": "IP20; for use indoors inside a protected area",
+            "status": "rated",
+            "source": "KUKA Sunrise Cabinet assembly instructions"
+          },
+          {
+            "category": "environment",
+            "standard": "Intended use",
+            "scope": "Manipulator and controller",
+            "value": "Indoor use only; outdoor and underground operation are excluded by the manufacturer",
+            "status": "not_rated",
+            "source": "KUKA LBR iiwa operating instructions"
+          },
+          {
+            "category": "hazardous_area",
+            "standard": "ATEX / IECEx",
+            "scope": "Manipulator and controller",
+            "value": "Not rated for explosive atmospheres; the manufacturer lists such use as misuse",
+            "status": "not_rated",
+            "source": "KUKA LBR iiwa operating instructions"
+          },
+          {
+            "category": "functional_safety",
+            "standard": "ISO 13849-1",
+            "scope": "Robot safety functions (emergency stop, safe stops, velocity, workspace, torque and collision monitoring)",
+            "value": "Performance Level d, Category 3, with safety components proof-tested at least every 12 months",
+            "status": "declared",
+            "source": "KUKA LBR iiwa operating instructions"
+          },
+          {
+            "category": "functional_safety",
+            "standard": "IEC 62061",
+            "scope": "Robot safety functions",
+            "value": "SIL 2",
+            "status": "declared",
+            "source": "KUKA LBR iiwa operating instructions"
+          },
+          {
+            "category": "machinery",
+            "standard": "Machinery Directive 2006/42/EC",
+            "scope": "Manipulator with controller (partly completed machinery)",
+            "value": "Declaration of incorporation; the integrated cell needs its own conformity assessment and CE marking",
+            "status": "declared",
+            "source": "KUKA LBR iiwa operating instructions"
+          },
+          {
+            "category": "machinery",
+            "standard": "ISO 10218-1",
+            "scope": "Industrial robot",
+            "value": "Applied standard (equivalent to ANSI/RIA R15.06-2012 Part 1); collaborative applications must be validated by the integrator",
+            "status": "declared",
+            "source": "KUKA LBR iiwa operating instructions"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "IEC 60204-1",
+            "scope": "Robot electrical equipment",
+            "value": "Applied standard",
+            "status": "declared",
+            "source": "KUKA LBR iiwa operating instructions"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "IEC 61000-6-2 / IEC 61000-6-4 (EMC and Low Voltage Directives, CE)",
+            "scope": "KUKA Sunrise Cabinet controller",
+            "value": "Immunity and emissions for industrial environments; CE marked",
+            "status": "declared",
+            "source": "KUKA LBR iiwa operating instructions"
+          }
+        ]
       },
       "constraints": {
         "notes": [
@@ -2719,7 +3185,96 @@
             "details": "mounts tools and additional equipment under the vehicle"
           }
         ],
-        "payload_customization": "platform"
+        "payload_customization": "platform",
+        "standards_ratings": [
+          {
+            "category": "environment",
+            "standard": "Depth rating",
+            "scope": "Defender ROV",
+            "value": "300 m standard (1,000 m option); our configuration is limited to 300 m by the sonar, DVL, Alpha 5 arms and 300 m tether",
+            "status": "rated",
+            "source": "VideoRay Defender datasheet",
+            "url": "https://videoray.com/wp-content/uploads/2025_SpecSheet_Defender-2.0.1.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "Depth and temperature rating",
+            "scope": "Oculus M1200d sonar",
+            "value": "300 m; -5 to +35 °C operating",
+            "status": "rated",
+            "source": "Blueprint Subsea Oculus M-Series datasheet",
+            "url": "https://download.videoray.com/documentation/mss/pdf/blueprint_subsea/oculus/Oculus_M-Series_Datasheet_EN.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "Depth and temperature rating; IEC 60068-2-64 vibration",
+            "scope": "Nortek DVL (DVL1000, 300 m version)",
+            "value": "300 m; -4 to +40 °C operating",
+            "status": "rated",
+            "source": "Nortek DVL1000-300m datasheet",
+            "url": "https://www.nortekgroup.com/products/dvl-1000-300m"
+          },
+          {
+            "category": "environment",
+            "standard": "Depth and temperature rating",
+            "scope": "Reach Robotics Alpha 5 arms (optional)",
+            "value": "300 m sea water; 5 to 35 °C operating",
+            "status": "rated",
+            "source": "Reach Robotics Alpha 5 techsheet",
+            "url": "https://reachrobotics.com/assets/techsheets/Techsheet-RA-5XXX-Alpha-5-MV007-1.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Workhorse Splashproof Controller (topside)",
+            "value": "IP65; for all-weather use on deck, not for immersion",
+            "status": "rated",
+            "source": "VideoRay Defender user manual"
+          },
+          {
+            "category": "hazardous_area",
+            "standard": "ATEX / IECEx",
+            "scope": "ROV, topside controller and tether system",
+            "value": "No explosion-protection rating published; not for use in classified hazardous zones",
+            "status": "none_published",
+            "source": "VideoRay Defender manual and datasheet"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "High-voltage tether protection",
+            "scope": "400 V DC tether power system",
+            "value": "Ground-fault circuit interrupter and line insulation monitor on the 400 V conductors; tethers rated 600 V DC",
+            "status": "declared",
+            "source": "VideoRay system voltage advisory",
+            "url": "https://download.videoray.com/documentation/mss/html_pro_5/system_voltage.html"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "CE / FCC",
+            "scope": "Defender system",
+            "value": "No declaration of conformity published by VideoRay",
+            "status": "none_published",
+            "source": "VideoRay Defender manual and datasheet"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "IEC 61000-6-2 / IEC 61000-6-3",
+            "scope": "Nortek DVL",
+            "value": "EMC immunity and emissions",
+            "status": "declared",
+            "source": "Nortek DVL1000-300m datasheet",
+            "url": "https://www.nortekgroup.com/products/dvl-1000-300m"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1",
+            "scope": "Green laser scaler (optional)",
+            "value": "Laser class not published; the manufacturer warns that the beams can damage eyes",
+            "status": "none_published",
+            "source": "VideoRay laser scaler instructions",
+            "url": "https://kb.videoray.com/wp-content/uploads/2023/02/WI-72920-LASER_SCALAR.pdf"
+          }
+        ]
       },
       "constraints": {
         "notes": [
