@@ -154,6 +154,51 @@ Standards & ratings
      - Spot robot (our 2020-2021 serial numbers)
      - -20 to 45 °C; up to 99% relative humidity, non-condensing (newer serial numbers are rated to 55 °C) (`Boston Dynamics Spot specifications (2019 edition) <https://bostondynamics.com/wp-content/uploads/2020/05/spot-spec-sheet.pdf>`__)
      - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - Velodyne VLP-16 LiDAR (EAP 2)
+     - IP67 (sensor head); -10 to +60 °C (`Velodyne VLP-16 datasheet <https://cdn.shopify.com/s/files/1/1750/5061/files/63-9229_Rev-H_Puck__Datasheet_Web.pdf>`__)
+     - Manufacturer rating
+   * - Environment
+     - IEC 60529
+     - Spot Dock (charging dock)
+     - IP54; 0 to 35 °C; for sheltered indoor installation only (Spot Dock instructions for use)
+     - Manufacturer rating
+   * - Hazardous areas
+     - ATEX / IECEx
+     - Spot robot
+     - Not intrinsically safe; no explosion-protection rating (certified gas-detector payloads exist but are not part of our units) (`Boston Dynamics Spot gas detector sheet <https://bostondynamics.com/wp-content/uploads/2026/06/spot-gas-detector-salesheet.pdf>`__)
+     - Not rated
+   * - Machinery safety
+     - Machinery Directive 2006/42/EC (CE)
+     - Our Spot units (built 2020-2021)
+     - Boston Dynamics' current EU declarations cover only later serial numbers; no declaration covering our units is published (Spot instructions for use, EU declaration of conformity)
+     - None published
+   * - Laser safety
+     - IEC 60825-1
+     - Velodyne VLP-16 LiDAR (EAP 2), 903 nm
+     - Class 1 (eye-safe) (`Velodyne VLP-16 datasheet <https://cdn.shopify.com/s/files/1/1750/5061/files/63-9229_Rev-H_Puck__Datasheet_Web.pdf>`__)
+     - Manufacturer declaration
+   * - Laser safety
+     - IEC 60825-1
+     - Body stereo cameras (infrared pattern projectors)
+     - Class 1 (`Boston Dynamics Spot specifications <https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf>`__)
+     - Manufacturer declaration
+   * - Electrical, EMC and radio
+     - FCC Part 15 (FCC ID 2ATBY-NMDB-2)
+     - Spot Wi-Fi radio module
+     - FCC equipment authorization grant (2019) (`FCC ID record <https://fccid.io/2ATBY-NMDB-2>`__)
+     - Third-party certified or tested
+   * - Electrical, EMC and radio
+     - UL 1564 / CSA C22.2 No. 107.2 (cTUVus)
+     - Spot Dock charger
+     - Certified (`Boston Dynamics Spot specifications <https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf>`__)
+     - Third-party certified or tested
+   * - Battery transport
+     - UN 38.3
+     - Spot battery (part 04-00336010-001, 564 Wh lithium-ion)
+     - Passed tests T.1 to T.5 and T.7 (independent test laboratory, 2021); ships as UN3480 Class 9 dangerous goods (`UN 38.3 test summary <https://support.bostondynamics.com/sfc/servlet.shepherd/version/download/068US00000fcqb3>`__)
+     - Third-party certified or tested
 
 .. note::
 

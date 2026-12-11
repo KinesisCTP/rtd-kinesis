@@ -2424,6 +2424,85 @@
             "status": "rated",
             "source": "Boston Dynamics Spot specifications (2019 edition)",
             "url": "https://bostondynamics.com/wp-content/uploads/2020/05/spot-spec-sheet.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Velodyne VLP-16 LiDAR (EAP 2)",
+            "value": "IP67 (sensor head); -10 to +60 °C",
+            "status": "rated",
+            "source": "Velodyne VLP-16 datasheet",
+            "url": "https://cdn.shopify.com/s/files/1/1750/5061/files/63-9229_Rev-H_Puck__Datasheet_Web.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Spot Dock (charging dock)",
+            "value": "IP54; 0 to 35 °C; for sheltered indoor installation only",
+            "status": "rated",
+            "source": "Spot Dock instructions for use"
+          },
+          {
+            "category": "hazardous_area",
+            "standard": "ATEX / IECEx",
+            "scope": "Spot robot",
+            "value": "Not intrinsically safe; no explosion-protection rating (certified gas-detector payloads exist but are not part of our units)",
+            "status": "not_rated",
+            "source": "Boston Dynamics Spot gas detector sheet",
+            "url": "https://bostondynamics.com/wp-content/uploads/2026/06/spot-gas-detector-salesheet.pdf"
+          },
+          {
+            "category": "machinery",
+            "standard": "Machinery Directive 2006/42/EC (CE)",
+            "scope": "Our Spot units (built 2020-2021)",
+            "value": "Boston Dynamics' current EU declarations cover only later serial numbers; no declaration covering our units is published",
+            "status": "none_published",
+            "source": "Spot instructions for use, EU declaration of conformity"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1",
+            "scope": "Velodyne VLP-16 LiDAR (EAP 2), 903 nm",
+            "value": "Class 1 (eye-safe)",
+            "status": "declared",
+            "source": "Velodyne VLP-16 datasheet",
+            "url": "https://cdn.shopify.com/s/files/1/1750/5061/files/63-9229_Rev-H_Puck__Datasheet_Web.pdf"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1",
+            "scope": "Body stereo cameras (infrared pattern projectors)",
+            "value": "Class 1",
+            "status": "declared",
+            "source": "Boston Dynamics Spot specifications",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "FCC Part 15 (FCC ID 2ATBY-NMDB-2)",
+            "scope": "Spot Wi-Fi radio module",
+            "value": "FCC equipment authorization grant (2019)",
+            "status": "certified",
+            "source": "FCC ID record",
+            "url": "https://fccid.io/2ATBY-NMDB-2"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "UL 1564 / CSA C22.2 No. 107.2 (cTUVus)",
+            "scope": "Spot Dock charger",
+            "value": "Certified",
+            "status": "certified",
+            "source": "Boston Dynamics Spot specifications",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          {
+            "category": "battery_transport",
+            "standard": "UN 38.3",
+            "scope": "Spot battery (part 04-00336010-001, 564 Wh lithium-ion)",
+            "value": "Passed tests T.1 to T.5 and T.7 (independent test laboratory, 2021); ships as UN3480 Class 9 dangerous goods",
+            "status": "certified",
+            "source": "UN 38.3 test summary",
+            "url": "https://support.bostondynamics.com/sfc/servlet.shepherd/version/download/068US00000fcqb3"
           }
         ]
       },
@@ -2616,6 +2695,83 @@
             "status": "rated",
             "source": "Boston Dynamics Spot specifications (2019 edition)",
             "url": "https://bostondynamics.com/wp-content/uploads/2020/05/spot-spec-sheet.pdf"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Spot Arm",
+            "value": "IP54; -20 to 45 °C",
+            "status": "rated",
+            "source": "Spot Arm safety and operations manual"
+          },
+          {
+            "category": "environment",
+            "standard": "IEC 60529",
+            "scope": "Spot Dock (charging dock)",
+            "value": "IP54; 0 to 35 °C; for sheltered indoor installation only",
+            "status": "rated",
+            "source": "Spot Dock instructions for use"
+          },
+          {
+            "category": "hazardous_area",
+            "standard": "ATEX / IECEx",
+            "scope": "Spot robot",
+            "value": "Not intrinsically safe; no explosion-protection rating (certified gas-detector payloads exist but are not part of our units)",
+            "status": "not_rated",
+            "source": "Boston Dynamics Spot gas detector sheet",
+            "url": "https://bostondynamics.com/wp-content/uploads/2026/06/spot-gas-detector-salesheet.pdf"
+          },
+          {
+            "category": "machinery",
+            "standard": "Machinery Directive 2006/42/EC (CE)",
+            "scope": "Our Spot units (built 2020-2021)",
+            "value": "Boston Dynamics' current EU declarations cover only later serial numbers; no declaration covering our units is published",
+            "status": "none_published",
+            "source": "Spot instructions for use, EU declaration of conformity"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1",
+            "scope": "Spot Arm gripper camera",
+            "value": "Class 1",
+            "status": "declared",
+            "source": "Spot Arm safety and operations manual"
+          },
+          {
+            "category": "laser",
+            "standard": "IEC 60825-1",
+            "scope": "Body stereo cameras (infrared pattern projectors)",
+            "value": "Class 1",
+            "status": "declared",
+            "source": "Boston Dynamics Spot specifications",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "FCC Part 15 (FCC ID 2ATBY-NMDB-2)",
+            "scope": "Spot Wi-Fi radio module",
+            "value": "FCC equipment authorization grant (2019)",
+            "status": "certified",
+            "source": "FCC ID record",
+            "url": "https://fccid.io/2ATBY-NMDB-2"
+          },
+          {
+            "category": "electrical_emc_radio",
+            "standard": "UL 1564 / CSA C22.2 No. 107.2 (cTUVus)",
+            "scope": "Spot Dock charger",
+            "value": "Certified",
+            "status": "certified",
+            "source": "Boston Dynamics Spot specifications",
+            "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+          },
+          {
+            "category": "battery_transport",
+            "standard": "UN 38.3",
+            "scope": "Spot battery (part 04-00336010-001, 564 Wh lithium-ion)",
+            "value": "Passed tests T.1 to T.5 and T.7 (independent test laboratory, 2021); ships as UN3480 Class 9 dangerous goods",
+            "status": "certified",
+            "source": "UN 38.3 test summary",
+            "url": "https://support.bostondynamics.com/sfc/servlet.shepherd/version/download/068US00000fcqb3"
           }
         ]
       },
