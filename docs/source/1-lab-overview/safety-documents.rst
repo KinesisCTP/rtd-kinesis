@@ -62,6 +62,9 @@ together.
    * - Dexterous Hand - RH56 - Inspire Robots
      - Risk Assessment - Inspire Robots RH56 Dexterous Hand (3256RA)
      - `Open PDF <../_static/onboarding-documents/5f574571305fbac7f391cf6f3a33e125d9a28f6cc7bf958f323ce56178da1f8f.pdf>`__
+   * - Drone - Elios 3 - Flyability
+     - Risk Assessment - Operation of Unmanned Aerial Vehicles (Drones) - Indoor and Outdoor (RA984)
+     - `Open PDF <../_static/onboarding-documents/94716261a4725ee66f704ac30dc43a36b704a389eda049d9cf59f29b0b191c7d.pdf>`__
    * - Drone - Matrice 300 RTK - DJI; Drone - Mavic 2 Pro - DJI
      - Risk Assessment - Indoor UAV Operation (3561RA)
      - `Open PDF <../_static/onboarding-documents/8cf4006c9f5c5fd269a2e2dcb5ae6720b165d4c14fe51426d3dfd720fe7162dc.pdf>`__

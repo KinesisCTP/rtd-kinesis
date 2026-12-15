@@ -33,8 +33,7 @@ Drone - Elios 3 - Flyability
    * - **Quantity**
      - 1
    * - **Status**
-     - Inactive
-
+     - Active
 
 
 Overview
@@ -250,7 +249,7 @@ Safety & operating limits
 
 **Access and operational conditions**
 
-- Not yet available to users. Operation requires completion of the Flyability online pilot training course and certificate, an approved local SOP and risk assessment, and commissioning checks. Booking opens once these are complete.
+- Available to users. Only trained and authorised pilots may operate the drone.
 
 **Approved operating area**
 
